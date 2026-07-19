@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --secondary: #f8fafc;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --bg-main: #ffffff;
+  --bg-subtle: #f1f5f9;
+  
+  --vitality-green: #22c55e;
+  --vitality-blue: #3b82f6;
+  --vitality-yellow: #eab308;
+  --vitality-orange: #f97316;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text-main);
+  background-color: var(--bg-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Accessibility outline */
+*:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Custom utilities */
+.btn-primary {
+  @apply px-6 py-3 bg-blue-600 text-white rounded-xl font-medium hover:bg-blue-700 transition-colors w-full text-center;
+}
+
+.btn-secondary {
+  @apply px-6 py-3 bg-slate-100 text-slate-700 rounded-xl font-medium hover:bg-slate-200 transition-colors w-full text-center;
+}
+
+.card {
+  @apply bg-white border border-slate-200 rounded-2xl p-5 shadow-sm;
+}

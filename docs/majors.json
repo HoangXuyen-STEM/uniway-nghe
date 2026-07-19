@@ -1,0 +1,2103 @@
+{
+  "_meta": {
+    "version": "P1-v1.1",
+    "so_nganh": 30,
+    "ngay_dong_goi": "2026-07",
+    "ghi_chu": "30 ngành Pha 1 UniWay Nghề — P1-v1.1 HOÀN CHỈNH: PO đã xác nhận 2 link nguồn (MOE, SCMP) ngày 2026-07-19, toàn bộ 30/30 record ở trạng thái approved. Nguồn url=null là nguồn đa trang, bổ sung link cụ thể khi rà soát Chặng 1. Mức lương cần đối chiếu trước khi publish. Chu kỳ rà soát: 6 tháng (lần tới 01/2027)."
+  },
+  "majors": [
+    {
+      "id": "khoa-hoc-may-tinh",
+      "ten_nganh": "Khoa học Máy tính",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành học về 'gốc rễ' của máy tính: thuật toán, cấu trúc dữ liệu, cách một hệ thống phần mềm lớn được thiết kế. Khác với học lập trình đơn thuần — đây là học cách TƯ DUY để giải bài toán bằng máy tính, nên nền tảng này ít lỗi thời hơn bất kỳ ngôn ngữ lập trình cụ thể nào.",
+      "bigFiveProfile": {
+        "O": 80,
+        "C": 75,
+        "E": 40,
+        "A": 45,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nhu cầu nhân lực nền tảng vững (thuật toán, hệ thống) tăng ngay cả khi AI viết code thay người — vì càng nhiều code do AI sinh ra, càng cần người hiểu sâu để kiểm soát chất lượng và kiến trúc. Điểm chuẩn KHMT các trường top VN liên tục ở nhóm cao nhất.",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Viết code cho tính năng đã mô tả rõ",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Sửa lỗi (debug) trong hệ thống lớn, nhiều tầng",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Thiết kế kiến trúc hệ thống, chọn đánh đổi hiệu năng–chi phí",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Đánh giá và kiểm soát chất lượng code do AI sinh ra",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Hiểu bài toán nghiệp vụ để quyết định XÂY GÌ",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Khi AI gõ phím thay người, giá trị chuyển từ 'viết code nhanh' sang 'biết hệ thống nên trông như thế nào'. Người giỏi nền tảng trở thành nhạc trưởng của dàn AI — người yếu nền tảng thì bị chính công cụ của mình qua mặt."
+      },
+      "fde_version": "Kỹ sư phần mềm thực chiến: người được thả vào hệ thống đang chạy của một doanh nghiệp thật — code cũ chồng chất, tài liệu thiếu, người dùng kêu ca — và tìm ra cách cải thiện mà không làm sập thứ đang hoạt động. AI hỗ trợ đắc lực, nhưng phán đoán 'đụng vào đâu trước' là của con người.",
+      "duong_chuyen_huong": [
+        "tri-tue-nhan-tao",
+        "khoa-hoc-du-lieu",
+        "an-toan-thong-tin"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 12–18tr/tháng; kỹ sư 3–5 năm 25–50tr; làm remote cho công ty nước ngoài có thể cao hơn nhiều. Cập nhật 07/2026 — cần đối chiếu khảo sát lương mới nhất.",
+      "sources": [
+        {
+          "title": "đề án tuyển sinh 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "cong-nghe-thong-tin",
+      "ten_nganh": "Công nghệ Thông tin",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành rộng nhất nhóm công nghệ: học cách xây dựng, vận hành và bảo trì hệ thống phần mềm, mạng, dữ liệu cho tổ chức. Đây là ngành đông sinh viên nhất Việt Nam nhiều năm liền — và cũng là ngành đang đổi ruột mạnh nhất vì AI.",
+      "bigFiveProfile": {
+        "O": 65,
+        "C": 70,
+        "E": 45,
+        "A": 50,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01",
+        "D01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Ngành KHÔNG suy tàn — nhu cầu chuyển đổi số vẫn rất lớn — nhưng phân hoá gay gắt: lập trình viên chỉ biết code theo yêu cầu là nhóm bị AI thay nhanh nhất, trong khi kỹ sư biết dùng AI + hiểu nghiệp vụ + triển khai thực địa lại thiếu trầm trọng. Tấm bằng CNTT không còn tự động bảo đảm việc làm như 5 năm trước; NHÁNH bạn chọn trong ngành mới quyết định.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Lập trình tính năng theo đặc tả có sẵn",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Kiểm thử phần mềm (test) cơ bản",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Vận hành, xử lý sự cố hệ thống đang chạy thật",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Tư vấn giải pháp chuyển đổi số cho doanh nghiệp cụ thể",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Chịu trách nhiệm hệ thống chạy ổn định cho tổ chức",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Bài học lớn nhất của ngành này: AI thay được người viết code, chưa thay được người chịu trách nhiệm về một hệ thống. Chọn CNTT hôm nay nghĩa là cam kết học liên tục — công cụ đổi 2 năm một lần, người không đổi theo sẽ bị bỏ lại."
+      },
+      "fde_version": "Chuyên viên chuyển đổi số thực chiến: người xuống tận hợp tác xã, phòng khám, trường học ở địa phương — nơi chưa từng có phòng IT — khảo sát cách họ làm việc và dựng giải pháp vừa túi tiền, vừa sức dùng. Tây Nguyên đầy những nơi như vậy, và AI là trợ thủ chứ không phải đối thủ của vai trò này.",
+      "duong_chuyen_huong": [
+        "an-toan-thong-tin",
+        "khoa-hoc-du-lieu",
+        "logistics-quan-ly-chuoi-cung-ung"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 10–15tr/tháng, phân hoá mạnh theo kỹ năng: nhóm biết tích hợp AI và làm việc trực tiếp với khách hàng cao hơn đáng kể. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "khảo sát tuyển dụng IT VN 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "khoa-hoc-du-lieu",
+      "ten_nganh": "Khoa học Dữ liệu",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành biến núi dữ liệu thô thành quyết định: từ dự báo giá nông sản, phân tích hành vi khách hàng đến hỗ trợ chẩn đoán bệnh. Trộn giữa toán thống kê, lập trình và hiểu biết về lĩnh vực mà dữ liệu nói về.",
+      "bigFiveProfile": {
+        "O": 80,
+        "C": 75,
+        "E": 40,
+        "A": 45,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nằm trong nhóm nghề tăng trưởng nhanh nhất theo WEF Future of Jobs 2025. Mọi tổ chức đều tích luỹ dữ liệu nhanh hơn khả năng hiểu nó — khoảng trống đó là việc làm. Các ĐH VN mở ngành này liên tục từ 2020 đến nay.",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Làm sạch, xử lý dữ liệu thô",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Chạy mô hình phân tích, vẽ biểu đồ theo yêu cầu",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Đặt đúng câu hỏi phân tích cho bài toán kinh doanh",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Phát hiện dữ liệu sai lệch, kết luận gây hiểu lầm",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Thuyết phục người ra quyết định tin và hành động theo phân tích",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI phân tích cực nhanh nhưng không biết câu hỏi nào ĐÁNG hỏi, và không chịu trách nhiệm khi phân tích dẫn đến quyết định sai. Người làm dữ liệu giỏi là người dịch được giữa hai thế giới: con số và con người ra quyết định."
+      },
+      "fde_version": "Nhà phân tích thực chiến: người ngồi cạnh chủ doanh nghiệp (kho nông sản, chuỗi cửa hàng, bệnh viện tỉnh) với dữ liệu lộn xộn trong Excel và Zalo, tự dựng đường ống dữ liệu từ con số 0 và trả lời câu hỏi sống còn của họ trong vài tuần. Không chờ dữ liệu đẹp — vì dữ liệu đẹp không tồn tại ngoài sách giáo khoa.",
+      "duong_chuyen_huong": [
+        "tri-tue-nhan-tao",
+        "khoa-hoc-may-tinh",
+        "ke-toan"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 12–18tr/tháng; chuyên gia 3–5 năm 30–60tr. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "đề án tuyển sinh 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "tri-tue-nhan-tao",
+      "ten_nganh": "Trí tuệ Nhân tạo",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành học cách dạy máy tính 'suy nghĩ': từ chatbot, xe tự lái đến hệ thống chẩn đoán bệnh. Bạn sẽ học toán, lập trình và cách đưa AI vào giải quyết vấn đề thật của con người.",
+      "bigFiveProfile": {
+        "O": 85,
+        "C": 75,
+        "E": 40,
+        "A": 45,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nhóm ngành được mở mới nhiều nhất toàn cầu. Từ năm 2012, các đại học Trung Quốc đã bổ sung khoảng 21.000 chương trình đào tạo và hủy hoặc tạm dừng khoảng 12.000 chương trình không còn phù hợp — làn sóng bổ sung gần đây hướng mạnh vào các lĩnh vực chiến lược mới nổi, tiêu biểu là 9 đại học TQ mở ngành 'trí tuệ hiện thân' (AI + robot); Việt Nam các ĐH lớn (BK HN, ĐHQG, FPT) liên tục mở rộng chỉ tiêu AI và dữ liệu (đề án tuyển sinh 2025–2026).",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Viết code huấn luyện/tinh chỉnh mô hình theo hướng dẫn có sẵn",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Làm sạch và chuẩn bị dữ liệu",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Thiết kế giải pháp AI cho một bài toán cụ thể (chọn cách tiếp cận, đánh đổi)",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Đánh giá mô hình có an toàn, công bằng, đáng tin không",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Làm việc với người dùng/doanh nghiệp để hiểu bài toán thật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Nghịch lý thú vị: AI tự động hoá chính các phần việc lặp lại của người làm AI. Phần con người còn lại — và ngày càng đắt giá — là phán đoán: bài toán nào đáng giải, giải pháp có đáng tin để dùng thật không."
+      },
+      "fde_version": "Kỹ sư AI triển khai thực địa: người mang mô hình vào bệnh viện, ngân hàng, nông trại thật — nơi dữ liệu lộn xộn, hệ thống cũ kỹ và người dùng hoài nghi. Đây là nhóm được săn đón nhất ngành hiện nay, vì xây demo thì dễ mà làm chạy thật mới khó.",
+      "duong_chuyen_huong": [
+        "khoa-hoc-du-lieu",
+        "an-toan-thong-tin",
+        "cong-nghe-vi-mach-ban-dan"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 12–20tr/tháng, kỹ sư 3–5 năm kinh nghiệm 30–60tr; thị trường quốc tế cao hơn nhiều lần. Cập nhật 07/2026",
+      "sources": [
+        {
+          "title": "Bộ Giáo dục Trung Quốc — thống kê điều chỉnh chương trình đào tạo từ 2012",
+          "url": "https://en.moe.gov.cn/news/media_highlights/202501/t20250121_1176522.html",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "SCMP — China's universities cut 12,000 'obsolete' degrees amid race to embrace AI era (dẫn số liệu Bộ GD TQ qua Tân Hoa Xã)",
+          "url": "https://www.scmp.com/economy/china-economy/article/3356913/chinas-universities-cut-12000-obsolete-degrees-amid-race-embrace-ai-era",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "khảo sát lương TopCV/VietnamWorks 2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO) — xác nhận link nguồn MOE + SCMP 2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "an-toan-thong-tin",
+      "ten_nganh": "An toàn Thông tin",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành bảo vệ hệ thống và dữ liệu trước tấn công mạng: từ ngân hàng, bệnh viện đến chính quyền số. Nghề của người 'nghĩ như kẻ tấn công để phòng thủ tốt hơn' — càng nhiều thứ lên mạng, nghề này càng khan người.",
+      "bigFiveProfile": {
+        "O": 70,
+        "C": 80,
+        "E": 35,
+        "A": 40,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Thiếu hụt nhân lực an ninh mạng là vấn đề toàn cầu kéo dài; AI làm tấn công mạng rẻ và nhiều hơn → nhu cầu phòng thủ tăng theo. VN đẩy mạnh chính phủ số và có quy định bảo vệ dữ liệu cá nhân → doanh nghiệp buộc phải đầu tư.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Quét lỗ hổng, giám sát cảnh báo tự động",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Phân tích mã độc, viết quy tắc phát hiện",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Điều tra sự cố xâm nhập thực tế (ai vào, bằng đường nào, lấy gì)",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Đấu trí với kẻ tấn công là con người có chủ đích",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Thuyết phục lãnh đạo đầu tư bảo mật trước khi sự cố xảy ra",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Đây là nghề đối kháng người-với-người: kẻ tấn công dùng AI thì người phòng thủ cũng dùng AI, và phần thắng thuộc về bên có phán đoán tốt hơn. AI là vũ khí — người cầm vũ khí vẫn là bạn."
+      },
+      "fde_version": "Chuyên gia ứng cứu sự cố thực chiến: nửa đêm hệ thống một doanh nghiệp bị mã hoá dữ liệu tống tiền, người này đến hiện trường (thật hoặc từ xa), vừa dập lửa vừa truy vết trong hệ thống chưa từng thấy trước đó. Không có sách hướng dẫn nào viết sẵn cho từng vụ.",
+      "duong_chuyen_huong": [
+        "khoa-hoc-may-tinh",
+        "cong-nghe-thong-tin",
+        "luat"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 12–18tr/tháng; chuyên gia có chứng chỉ quốc tế 30–70tr. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "ISC2 workforce study",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "cong-nghe-vi-mach-ban-dan",
+      "ten_nganh": "Công nghệ Vi mạch Bán dẫn",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành thiết kế và sản xuất 'bộ não vật lý' của mọi thiết bị điện tử — con chip. AI càng bùng nổ càng khát chip, và Việt Nam đang được các tập đoàn toàn cầu chọn làm điểm đến mới của chuỗi cung ứng bán dẫn.",
+      "bigFiveProfile": {
+        "O": 70,
+        "C": 85,
+        "E": 35,
+        "A": 40,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Ngành được cả nhà nước lẫn thị trường đặt cược: năm 2025 Bộ GD&ĐT lần đầu ban hành chuẩn chương trình đào tạo vi mạch bán dẫn bậc ĐH–thạc sĩ; VN đặt mục tiêu hàng chục nghìn kỹ sư bán dẫn. Trung Quốc, Mỹ, Nhật đều coi đây là ngành chiến lược quốc gia. Lưu ý trung thực: chu kỳ ngành chip có lúc nóng lúc nguội — nhưng xu hướng dài hạn đi lên.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Vẽ và kiểm tra layout mạch theo quy tắc có sẵn",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Mô phỏng, chạy kiểm thử thiết kế",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Thiết kế kiến trúc chip, tối ưu đánh đổi điện năng–hiệu năng",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Gỡ lỗi chip vật lý khi sản xuất thật ra sai (debug silicon)",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Vận hành trong nhà máy với thiết bị siêu chính xác",
+            "muc_ai": "thap"
+          }
+        ],
+        "phan_con_nguoi": "Chip là nơi thế giới số chạm thế giới vật lý — sai một lớp silicon là mất hàng triệu đô, không có nút 'undo'. AI hỗ trợ thiết kế rất mạnh, nhưng trách nhiệm với sản phẩm vật lý đắt đỏ này vẫn cần bàn tay và phán đoán con người."
+      },
+      "fde_version": "Kỹ sư ứng dụng thực địa của ngành chip: người mang chip của hãng đến tận nhà máy khách hàng, giúp họ tích hợp vào sản phẩm thật và xử lý những lỗi chỉ xuất hiện ngoài đời — vai trò 'field application engineer' là cánh cửa vào ngành được tuyển nhiều nhất tại VN hiện nay.",
+      "duong_chuyen_huong": [
+        "ky-thuat-dien-dien-tu",
+        "ky-thuat-co-dien-tu",
+        "khoa-hoc-may-tinh"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 12–20tr/tháng tại các công ty thiết kế chip; tăng nhanh theo kinh nghiệm do khan hiếm nhân lực. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "Bộ GD&ĐT 2025",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "chiến lược bán dẫn quốc gia",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-co-dien-tu",
+      "ten_nganh": "Kỹ thuật Cơ điện tử",
+      "nhom_nganh": "ky_thuat",
+      "mo_ta": "Ngành lai giữa cơ khí, điện tử và lập trình — người thiết kế, lắp đặt và vận hành robot, dây chuyền tự động hoá. Khi các nhà máy đua nhau tự động hoá, đây chính là người xây và nuôi những cỗ máy đó.",
+      "bigFiveProfile": {
+        "O": 65,
+        "C": 75,
+        "E": 40,
+        "A": 45,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Làn sóng dịch chuyển sản xuất về VN + xu hướng robot hoá nhà máy tạo nhu cầu lớn và kéo dài. Chín đại học Trung Quốc đã mở ngành 'trí tuệ hiện thân' (robot + AI) trong đợt tái cấu trúc đào tạo quy mô lớn — tín hiệu rõ về hướng đi của cả khu vực.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Vẽ thiết kế cơ khí, mô phỏng trên phần mềm",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Lập trình điều khiển PLC theo bài toán chuẩn",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Lắp đặt, hiệu chỉnh máy móc tại nhà xưởng thật",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Chẩn đoán vì sao dây chuyền dừng — giữa tiếng ồn, dầu mỡ và áp lực sản xuất",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Thiết kế hệ thống tự động hoá cho một nhà máy cụ thể",
+            "muc_ai": "thap"
+          }
+        ],
+        "phan_con_nguoi": "Nghịch lý đẹp của ngành: robot càng nhiều, càng cần người hiểu robot. AI thiết kế trên màn hình rất giỏi, nhưng cỗ máy thật kẹt lúc 2 giờ sáng thì cần bàn tay và đôi tai của kỹ sư đứng cạnh nó."
+      },
+      "fde_version": "Kỹ sư tự động hoá thực chiến: người vào nhà máy đang chạy, quan sát công nhân làm việc, tìm ra công đoạn nào đáng tự động hoá trước và tự dựng giải pháp vừa túi tiền — thay vì bán một hệ thống đắt đỏ theo catalogue. Các xưởng chế biến nông sản Tây Nguyên đang cần chính xác kiểu người này.",
+      "duong_chuyen_huong": [
+        "ky-thuat-dien-dien-tu",
+        "cong-nghe-vi-mach-ban-dan",
+        "ky-thuat-o-to"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 10–15tr/tháng; kỹ sư có kinh nghiệm vận hành dây chuyền tại doanh nghiệp FDI 20–40tr. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "SCMP — China's universities cut 12,000 'obsolete' degrees amid race to embrace AI era (dẫn số liệu Bộ GD TQ qua Tân Hoa Xã)",
+          "url": "https://www.scmp.com/economy/china-economy/article/3356913/chinas-universities-cut-12000-obsolete-degrees-amid-race-embrace-ai-era",
+          "accessed_at": "2026-07-10"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO) — xác nhận link nguồn MOE + SCMP 2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-dien-dien-tu",
+      "ten_nganh": "Kỹ thuật Điện – Điện tử",
+      "nhom_nganh": "ky_thuat",
+      "mo_ta": "Ngành về dòng điện và thiết bị điện: từ hệ thống điện toà nhà, lưới điện, điện mặt trời đến mạch điện tử trong thiết bị. Chừng nào xã hội còn cắm điện, ngành này còn việc — và điện đang ngày càng nhiều chứ không ít đi.",
+      "bigFiveProfile": {
+        "O": 50,
+        "C": 80,
+        "E": 40,
+        "A": 50,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Nhu cầu ổn định và đang được cộng hưởng bởi hai làn sóng: năng lượng tái tạo (Tây Nguyên là thủ phủ điện gió – điện mặt trời) và điện khí hoá giao thông. Trung tâm dữ liệu AI cũng ngốn điện khổng lồ — nghề điện hưởng lợi gián tiếp từ chính cơn sốt AI.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Tính toán, vẽ sơ đồ hệ thống điện theo tiêu chuẩn",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Giám sát thông số vận hành từ xa",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Thi công, đấu nối hệ thống điện thật",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Xử lý sự cố điện tại hiện trường — nơi sai một bước là nguy hiểm tính mạng",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Thiết kế giải pháp năng lượng cho công trình cụ thể",
+            "muc_ai": "thap"
+          }
+        ],
+        "phan_con_nguoi": "Điện là thứ không tha lỗi lầm — vì vậy xã hội luôn cần người có chứng chỉ, có kinh nghiệm và dám chịu trách nhiệm đặt tay vào tủ điện. AI tính toán hộ, nhưng không leo cột điện và không ký biên bản nghiệm thu thay con người."
+      },
+      "fde_version": "Kỹ sư điện thực chiến: người khảo sát trang trại, nhà xưởng ở vùng sâu và thiết kế hệ điện mặt trời + lưu trữ vừa nhu cầu vừa túi tiền của chủ — mỗi nơi một bài toán khác nhau về địa hình, tải điện và ngân sách. Điện gió, điện mặt trời Tây Nguyên chính là sân chơi lớn của vai trò này.",
+      "duong_chuyen_huong": [
+        "ky-thuat-co-dien-tu",
+        "cong-nghe-vi-mach-ban-dan",
+        "ky-thuat-xay-dung"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 9–14tr/tháng; kỹ sư vận hành nhà máy năng lượng hoặc có chứng chỉ hành nghề cao hơn. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "Quy hoạch điện VIII",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "báo cáo năng lượng tái tạo VN",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-o-to",
+      "ten_nganh": "Kỹ thuật Ô tô",
+      "nhom_nganh": "ky_thuat",
+      "mo_ta": "Ngành về thiết kế, sản xuất, bảo dưỡng và sửa chữa ô tô. Đang ở giữa cuộc chuyển mình lớn nhất trăm năm của chính nó: từ xe xăng sang xe điện — nguy cơ cho người học kiểu cũ, cơ hội cho người học kiểu mới.",
+      "bigFiveProfile": {
+        "O": 55,
+        "C": 75,
+        "E": 45,
+        "A": 50,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Ngành không thu hẹp — người Việt mua xe ngày càng nhiều — nhưng đổi ruột mạnh: xe điện ít chi tiết cơ khí hơn hẳn xe xăng, phần giá trị dịch chuyển sang pin, phần mềm và điện tử. Kỹ thuật viên chỉ biết động cơ đốt trong sẽ hụt hơi trong 10 năm tới; người giỏi cả điện – điện tử – phần mềm xe đang rất thiếu (VinFast và các hãng tuyển liên tục).",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Chẩn đoán lỗi qua máy đọc và phần mềm",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Tra cứu quy trình sửa chữa theo hãng",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Tháo lắp, sửa chữa cơ khí và hệ thống điện trên xe thật",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Xử lý pin cao áp xe điện — việc đòi hỏi chứng chỉ và an toàn nghiêm ngặt",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Tư vấn, tạo niềm tin với chủ xe",
+            "muc_ai": "thap"
+          }
+        ],
+        "phan_con_nguoi": "Máy chẩn đoán chỉ ra mã lỗi, nhưng chiếc xe kêu 'lạch cạch khi lên dốc buổi sáng' thì cần người nghe, lái thử và phán đoán. Xe càng nhiều phần mềm, người sửa càng phải giỏi cả hai thế giới — và người như vậy đang đếm được trên đầu ngón tay ở mỗi tỉnh."
+      },
+      "fde_version": "Kỹ thuật viên xe điện thực chiến: khi xe điện về đến các tỉnh mà mạng lưới sửa chữa chưa theo kịp, người dám học sớm về pin cao áp và phần mềm xe sẽ là 'người duy nhất trong vùng' xử lý được — vị thế mà không nhân viên xưởng lớn nào ở thành phố có được.",
+      "duong_chuyen_huong": [
+        "ky-thuat-co-dien-tu",
+        "ky-thuat-dien-dien-tu",
+        "logistics-quan-ly-chuoi-cung-ung"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–13tr/tháng; kỹ thuật viên xe điện được đào tạo chính hãng hoặc cố vấn dịch vụ giỏi cao hơn đáng kể. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "lộ trình chuyển đổi xe điện VN",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "báo cáo thị trường ô tô 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-xay-dung",
+      "ten_nganh": "Kỹ thuật Xây dựng",
+      "nhom_nganh": "ky_thuat",
+      "mo_ta": "Ngành thiết kế, thi công và quản lý công trình: nhà ở, cầu đường, hạ tầng. Nghề tạo ra những thứ tồn tại hàng chục năm — và cũng là nghề mà sai lầm đắt giá nhất, nên trách nhiệm con người không thể chuyển giao.",
+      "bigFiveProfile": {
+        "O": 50,
+        "C": 80,
+        "E": 50,
+        "A": 50,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Đầu tư công hạ tầng (cao tốc, sân bay, đường sắt) là động lực tăng trưởng được ưu tiên nhiều năm tới; đô thị hoá Tây Nguyên còn dư địa lớn. Ngành có tính chu kỳ — lúc thị trường bất động sản trầm thì việc tư nhân ít đi — nhưng hạ tầng công kéo lại.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Vẽ kỹ thuật, dựng mô hình BIM, bóc khối lượng",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Tính toán kết cấu theo bài toán chuẩn",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Giám sát thi công tại công trường thật",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Xử lý phát sinh hiện trường: địa chất khác khảo sát, vật tư trễ, thời tiết",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Ký và chịu trách nhiệm pháp lý về an toàn công trình",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Không ai giao cho AI ký bản vẽ chịu lực của một cây cầu. Phần văn phòng của nghề (vẽ, tính, bóc tách) đang được AI tăng tốc mạnh — người kỹ sư được giải phóng để làm phần chỉ con người làm được: đứng ở công trường, quyết định và chịu trách nhiệm."
+      },
+      "fde_version": "Kỹ sư công trường thực chiến: mỗi công trình là một bài toán chưa có lời giải sẵn — nền đất khác dự tính, mưa kéo dài, đội thợ mỗi nơi một trình độ. Người điều phối được tất cả thứ lộn xộn đó để công trình về đích an toàn, đúng hạn chính là phiên bản 'forward deployed' nguyên bản nhất trong mọi ngành nghề.",
+      "duong_chuyen_huong": [
+        "ky-thuat-dien-dien-tu",
+        "logistics-quan-ly-chuoi-cung-ung",
+        "ky-thuat-co-dien-tu"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 9–14tr/tháng; chỉ huy trưởng công trường, kỹ sư có chứng chỉ hành nghề 20–40tr. Nghề đi công trình xa nhà — cần cân nhắc lối sống. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "kế hoạch đầu tư công trung hạn",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "quy hoạch vùng Tây Nguyên",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "quan-tri-kinh-doanh",
+      "ten_nganh": "Quản trị Kinh doanh",
+      "nhom_nganh": "kinh_te",
+      "mo_ta": "Ngành học cách vận hành một tổ chức: chiến lược, nhân sự, tài chính, vận hành. Kiến thức rộng và hữu ích — nhưng chính vì ai học cũng được nên đây là ngành cần chiến lược cá nhân rõ ràng nhất trong cả danh mục này.",
+      "bigFiveProfile": {
+        "O": 60,
+        "C": 65,
+        "E": 75,
+        "A": 60,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01",
+        "D01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "thu_hep",
+      "suc_song_ghi_chu": "Nói thẳng vì tôn trọng bạn: Từ năm 2012, các đại học Trung Quốc đã bổ sung khoảng 21.000 chương trình đào tạo và hủy hoặc tạm dừng khoảng 12.000 chương trình không còn phù hợp; báo chí quốc tế ghi nhận các đợt cắt giảm tập trung vào nghệ thuật, nhân văn, ngoại ngữ và các ngành quản trị do dư cung cử nhân kiến thức chung chung. VN chưa cắt nhưng cùng logic thị trường: bằng QTKD đại trà cạnh tranh rất gắt. NHƯNG — quản trị + một chuyên môn sâu (nông sản, công nghệ, y tế) hoặc + kinh nghiệm khởi sự kinh doanh thật vẫn là tổ hợp mạnh. Vấn đề không phải ngành, mà là học nó KIỂU GÌ.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Soạn báo cáo, kế hoạch kinh doanh dạng chuẩn",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Phân tích thị trường từ dữ liệu có sẵn",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Đàm phán, xây dựng quan hệ đối tác",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Ra quyết định trong khủng hoảng, thông tin không đầy đủ",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Dẫn dắt, truyền động lực cho đội ngũ con người",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI viết kế hoạch kinh doanh trong 5 phút — nghĩa là bản kế hoạch không còn là giá trị. Giá trị nằm ở người dám chịu trách nhiệm thực thi, xoay xở khi kế hoạch vỡ, và giữ được lòng người trong tổ chức. Đó là thứ không học được từ giáo trình, chỉ học được từ việc LÀM thật."
+      },
+      "fde_version": "Người vận hành thực chiến: thay vì làm 'nhân viên kinh doanh' thứ 500 của một công ty lớn, hãy nghĩ đến việc vực dậy chính cơ sở kinh doanh của gia đình (đại lý nông sản, nhà vườn, cửa hàng) bằng quản trị bài bản + công cụ AI. Ở Tây Nguyên, người biết quản trị hiện đại HÓA kinh tế gia đình có giá trị hơn nhiều tấm bằng treo tường.",
+      "duong_chuyen_huong": [
+        "marketing",
+        "logistics-quan-ly-chuoi-cung-ung",
+        "ke-toan"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm 8–12tr/tháng, phân hoá cực mạnh theo năng lực thực tế và mạng lưới quan hệ — đây là ngành mà tấm bằng quyết định ít nhất, con người quyết định nhiều nhất. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "Bộ Giáo dục Trung Quốc — thống kê điều chỉnh chương trình đào tạo từ 2012",
+          "url": "https://en.moe.gov.cn/news/media_highlights/202501/t20250121_1176522.html",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "SCMP — China's universities cut 12,000 'obsolete' degrees amid race to embrace AI era (dẫn số liệu Bộ GD TQ qua Tân Hoa Xã)",
+          "url": "https://www.scmp.com/economy/china-economy/article/3356913/chinas-universities-cut-12000-obsolete-degrees-amid-race-embrace-ai-era",
+          "accessed_at": "2026-07-10"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO) — xác nhận link nguồn MOE + SCMP 2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "marketing",
+      "ten_nganh": "Marketing",
+      "nhom_nganh": "kinh_te",
+      "mo_ta": "Ngành làm cho đúng người biết đến, tin và chọn một sản phẩm: nghiên cứu khách hàng, xây thương hiệu, nội dung, quảng cáo số. Là một trong những ngành bị AI thay đổi nhanh nhất — theo cả hai chiều tốt và xấu.",
+      "bigFiveProfile": {
+        "O": 75,
+        "C": 60,
+        "E": 75,
+        "A": 60,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01",
+        "D01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Nhu cầu marketing không giảm — mọi doanh nghiệp đều cần bán hàng — nhưng cấu trúc việc làm đảo lộn: AI sản xuất nội dung, chạy quảng cáo, thiết kế hình ảnh nhanh và rẻ, nên vị trí 'thợ nội dung' đại trà thu hẹp mạnh. Nhánh sống khoẻ: chiến lược thương hiệu, hiểu sâu khách hàng, sáng tạo có bản sắc — và người điều khiển được cả dàn công cụ AI.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Viết nội dung quảng cáo, bài đăng mạng xã hội hàng loạt",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Thiết kế hình ảnh, video quảng cáo cơ bản",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Phân tích số liệu chiến dịch, tối ưu quảng cáo",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Xây chiến lược thương hiệu dài hạn, định vị khác biệt",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Nghe và hiểu khách hàng thật — điều họ không nói ra trong khảo sát",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Khi ai cũng dùng AI tạo nội dung, nội dung trở nên giống nhau đến nhàm — và sự khác biệt quay về thứ AI không có: trải nghiệm sống thật, sự thấu hiểu văn hoá địa phương, và câu chuyện chỉ mình bạn kể được. Nghề marketing không chết; marketing nhạt mới chết."
+      },
+      "fde_version": "Người làm thị trường thực chiến: thay vì ngồi văn phòng chạy quảng cáo cho sản phẩm người khác, hãy hình dung người xuống tận nhà vườn sầu riêng, hợp tác xã cà phê — sống cùng sản phẩm, hiểu người mua, rồi tự xây thương hiệu nông sản từ con số 0 bằng công cụ AI. Tây Nguyên đầy sản vật tốt đang thiếu đúng người kể chuyện.",
+      "duong_chuyen_huong": [
+        "truyen-thong-da-phuong-tien",
+        "quan-tri-kinh-doanh",
+        "thiet-ke-do-hoa"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–13tr/tháng, phân hoá rất mạnh: người có danh mục dự án thật và kỹ năng AI vượt xa mặt bằng. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "khảo sát ngành quảng cáo – truyền thông 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "ke-toan",
+      "ten_nganh": "Kế toán",
+      "nhom_nganh": "kinh_te",
+      "mo_ta": "Ngành ghi chép, kiểm soát và 'kể câu chuyện' tài chính của một tổ chức bằng con số. Mọi doanh nghiệp, trường học, bệnh viện đều cần — nhưng cách làm nghề đang thay đổi nhanh vì phần mềm và AI.",
+      "bigFiveProfile": {
+        "O": 40,
+        "C": 85,
+        "E": 40,
+        "A": 55,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01",
+        "D01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Ngành KHÔNG biến mất — doanh nghiệp nào cũng cần — nhưng đầu việc nhập liệu, đối chiếu, lập báo cáo định kỳ đang được phần mềm + AI làm thay rất nhanh. Nhánh sống khoẻ: kế toán quản trị, phân tích tài chính, kiểm toán, thuế — nơi cần phán đoán và chịu trách nhiệm pháp lý.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Nhập liệu chứng từ, đối chiếu sổ sách",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Lập báo cáo tài chính định kỳ",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Phân tích số liệu để tư vấn quyết định kinh doanh",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Xử lý tình huống thuế/pháp lý phức tạp, làm việc với cơ quan chức năng",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Chịu trách nhiệm ký và bảo vệ số liệu trước pháp luật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Con số thì máy tính được, nhưng trách nhiệm thì không giao cho máy được. Người kế toán tương lai giống 'bác sĩ tài chính' của doanh nghiệp: đọc số liệu máy làm ra, chẩn đoán vấn đề và chịu trách nhiệm về kết luận của mình."
+      },
+      "fde_version": "Kế toán thực chiến: người xuống tận doanh nghiệp nhỏ (quán cà phê, nông trại, xưởng gỗ ở chính Đắk Lắk) đang chuyển đổi số, tự thiết kế quy trình quản lý tiền phù hợp với từng nơi — thay vì ngồi chờ chứng từ đến bàn. AI làm sổ sách, họ làm giải pháp.",
+      "duong_chuyen_huong": [
+        "logistics-quan-ly-chuoi-cung-ung",
+        "khoa-hoc-du-lieu",
+        "quan-tri-kinh-doanh"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–12tr/tháng; kế toán trưởng/kiểm toán viên có chứng chỉ hành nghề 25–50tr. Cập nhật 07/2026",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "TopCV 2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "logistics-quan-ly-chuoi-cung-ung",
+      "ten_nganh": "Logistics & Quản lý Chuỗi cung ứng",
+      "nhom_nganh": "kinh_te",
+      "mo_ta": "Ngành đưa hàng hoá đi từ nơi sản xuất đến tay người dùng nhanh nhất, rẻ nhất: kho bãi, vận tải, xuất nhập khẩu, điều phối chuỗi cung ứng. Mỗi trái sầu riêng Tây Nguyên sang Trung Quốc, mỗi đơn hàng online về buôn làng — đều là logistics.",
+      "bigFiveProfile": {
+        "O": 55,
+        "C": 80,
+        "E": 60,
+        "A": 55,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01",
+        "D01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "VN hưởng lợi kép: dịch chuyển chuỗi cung ứng toàn cầu về Đông Nam Á + thương mại điện tử và xuất khẩu nông sản bùng nổ. Chi phí logistics VN còn cao so với khu vực — nghĩa là còn nhiều bài toán chưa ai giải, tức còn nhiều việc làm giá trị.",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Theo dõi đơn hàng, cập nhật chứng từ",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Tối ưu tuyến đường, dự báo nhu cầu kho",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Đàm phán giá cước, xây quan hệ với hãng tàu, nhà xe",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Xử lý khủng hoảng: hàng kẹt cảng, container hỏng lạnh, đường tắc mùa thu hoạch",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Thiết kế chuỗi cung ứng cho một mặt hàng cụ thể",
+            "muc_ai": "thap"
+          }
+        ],
+        "phan_con_nguoi": "AI tối ưu tuyến đường trên bản đồ, nhưng lô sầu riêng chín rục ở cửa khẩu lúc nửa đêm thì cần người gọi đúng số điện thoại, nói đúng câu và quyết đúng lúc. Chuỗi cung ứng là chuỗi của những con người — người điều phối giỏi là người giữ được cả hệ thần kinh đó."
+      },
+      "fde_version": "Người điều phối thực chiến: mùa thu hoạch cà phê, sầu riêng là một chiến dịch hậu cần khổng lồ đầy bất trắc — thời tiết, giá cước, cửa khẩu. Người đứng giữa nông dân, nhà xe và bên mua, ứng biến từng ngày để hàng đi trót lọt, chính là 'forward deployed' của ngành này, và Tây Nguyên cần họ mỗi mùa vụ.",
+      "duong_chuyen_huong": [
+        "quan-tri-kinh-doanh",
+        "ke-toan",
+        "nong-nghiep-cong-nghe-cao"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 9–14tr/tháng; chuyên viên xuất nhập khẩu, điều phối chuỗi có kinh nghiệm 18–35tr. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "báo cáo logistics VN thường niên",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "số liệu xuất khẩu nông sản",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "y-khoa",
+      "ten_nganh": "Y khoa",
+      "nhom_nganh": "y_duoc",
+      "mo_ta": "Ngành đào tạo bác sĩ — 6 năm học cộng nhiều năm chuyên khoa, đổi lại là nghề gắn trực tiếp với sinh mạng con người. Đường dài nhất, kỷ luật khắc nghiệt nhất, và cũng là một trong những nghề bền vững nhất trước mọi làn sóng công nghệ.",
+      "bigFiveProfile": {
+        "O": 60,
+        "C": 85,
+        "E": 50,
+        "A": 75,
+        "S": 75
+      },
+      "to_hop_mon": [
+        "B00"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Dân số VN già hoá nhanh, hệ thống y tế cơ sở (đặc biệt vùng Tây Nguyên) thiếu bác sĩ kéo dài. AI thay đổi CÁCH hành nghề chứ không giảm nhu cầu bác sĩ. Điểm chuẩn luôn nhóm cao nhất cả nước — cần cân nhắc kỹ sức học và độ bền cam kết.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Đọc phim chụp, kết quả xét nghiệm sàng lọc ban đầu",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Ghi chép bệnh án, thủ tục hành chính",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Chẩn đoán ca phức tạp, nhiều bệnh chồng lấn",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Thủ thuật, phẫu thuật trên cơ thể thật",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Thông báo tin xấu, đồng hành cùng bệnh nhân và gia đình",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI đọc phim giỏi hơn ở một số việc hẹp, nhưng bệnh nhân không phải là tấm phim — họ là con người sợ hãi cần được tin tưởng. Bác sĩ tương lai làm việc CÙNG AI: máy sàng lọc, người quyết định và chịu trách nhiệm. Ai giỏi cả hai sẽ dẫn đầu thế hệ mới của nghề."
+      },
+      "fde_version": "Bác sĩ tuyến đầu ở nơi thiếu thốn: trạm y tế xã vùng sâu không có máy móc hiện đại, phải chẩn đoán bằng lâm sàng, ứng biến với nguồn lực có hạn và quyết định chuyển tuyến đúng lúc. Đây là dạng 'thực chiến' lâu đời nhất của y khoa — và AI trên điện thoại đang trở thành trợ thủ đắc lực nhất của chính họ.",
+      "duong_chuyen_huong": [
+        "duoc-hoc",
+        "dieu-duong",
+        "ky-thuat-xet-nghiem-y-hoc"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm hệ công lập theo ngạch bậc (khiêm tốn), tăng mạnh sau chuyên khoa; hệ tư nhân và phòng khám riêng biến động lớn. Nghề tích luỹ dài hạn, không phải nghề giàu nhanh. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "quy hoạch nhân lực y tế",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "niên giám thống kê y tế",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "dieu-duong",
+      "ten_nganh": "Điều dưỡng",
+      "nhom_nganh": "y_duoc",
+      "mo_ta": "Ngành chăm sóc người bệnh trực tiếp và liên tục — người ở cạnh bệnh nhân nhiều nhất trong bệnh viện. Ít được tung hô hơn bác sĩ nhưng là xương sống của mọi hệ thống y tế, và đang là một trong những nghề được thế giới săn đón nhất.",
+      "bigFiveProfile": {
+        "O": 45,
+        "C": 80,
+        "E": 55,
+        "A": 85,
+        "S": 75
+      },
+      "to_hop_mon": [
+        "B00"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Già hoá dân số ở VN, Nhật, Đức, Hàn tạo cơn khát điều dưỡng toàn cầu — đây là một trong số ít ngành có đường xuất khẩu lao động KỸ NĂNG rõ ràng, thu nhập tốt và học được nghề thật. WEF xếp nhóm chăm sóc sức khoẻ vào các nghề tăng trưởng số lượng lớn nhất đến 2030.",
+      "aiImpact": {
+        "tong_quan": "rat_thap",
+        "dau_viec": [
+          {
+            "ten": "Ghi chép hồ sơ, theo dõi chỉ số qua thiết bị",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Nhắc lịch thuốc, cảnh báo bất thường tự động",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Chăm sóc thân thể trực tiếp: tiêm truyền, thay băng, đỡ dậy",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Nhận ra thay đổi 'khang khác' của bệnh nhân trước khi máy báo",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "An ủi, động viên bệnh nhân và người nhà",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Robot chưa đỡ nổi một cụ già dậy khỏi giường một cách an toàn và ấm áp. Nghề này nằm ở giao điểm của kỹ thuật y khoa và sự chăm sóc con người — chính xác vùng AI yếu nhất. Máy móc sẽ gánh phần giấy tờ để điều dưỡng làm đúng phần người hơn."
+      },
+      "fde_version": "Điều dưỡng cộng đồng thực chiến: người đến tận nhà bệnh nhân ở buôn làng xa, tự đánh giá tình trạng, xử lý trong điều kiện thiếu thiết bị và kết nối bác sĩ từ xa khi cần. Vùng Tây Nguyên đất rộng người thưa chính là nơi vai trò này quý nhất.",
+      "duong_chuyen_huong": [
+        "y-khoa",
+        "ky-thuat-xet-nghiem-y-hoc",
+        "tam-ly-hoc"
+      ],
+      "muc_luong_tham_khao": "VN hệ công lập theo ngạch bậc; làm việc tại Nhật/Đức theo chương trình chính thức có thể đạt 35–60tr/tháng quy đổi. Cập nhật 07/2026 — cần đối chiếu từng chương trình.",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "các chương trình hợp tác điều dưỡng VN–Nhật/Đức",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "duoc-hoc",
+      "ten_nganh": "Dược học",
+      "nhom_nganh": "y_duoc",
+      "mo_ta": "Ngành về thuốc: từ nghiên cứu, sản xuất, kiểm nghiệm đến tư vấn sử dụng an toàn tại nhà thuốc và bệnh viện. Con đường rộng hơn nhiều người nghĩ — không chỉ đứng quầy bán thuốc.",
+      "bigFiveProfile": {
+        "O": 55,
+        "C": 80,
+        "E": 45,
+        "A": 65,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "B00"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Nhu cầu thuốc tăng theo già hoá dân số; công nghiệp dược VN được quy hoạch phát triển nội địa hoá. Nhánh bán lẻ nhà thuốc đang bão hoà ở đô thị lớn và chịu sức ép chuỗi lớn; nhánh dược lâm sàng, kiểm nghiệm, sản xuất theo chuẩn quốc tế đang thiếu người.",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Tra cứu tương tác thuốc, kiểm tra đơn tự động",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Quản lý kho, dự báo nhu cầu thuốc",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Tư vấn dùng thuốc cho từng bệnh nhân cụ thể (tuổi, bệnh nền, hoàn cảnh)",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Dược lâm sàng: cùng bác sĩ tối ưu phác đồ tại giường bệnh",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Chịu trách nhiệm pháp lý về chất lượng và cấp phát thuốc",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI tra cứu thuốc nhanh hơn mọi dược sĩ, nhưng đứng giữa nhà thuốc nghe một người bà kể triệu chứng lẫn lộn của cháu — hiểu đúng, hỏi lại đúng và biết khi nào phải nói 'đi khám ngay' — vẫn là nghề của con người có trách nhiệm."
+      },
+      "fde_version": "Dược sĩ thực chiến: người đưa quy trình quản lý thuốc chuẩn về trạm y tế và nhà thuốc vùng xa — nơi bảo quản thiếu điều kiện, người dân quen tự mua kháng sinh — và thiết kế giải pháp phù hợp thực tế từng nơi thay vì chỉ áp quy định trên giấy.",
+      "duong_chuyen_huong": [
+        "y-khoa",
+        "cong-nghe-thuc-pham",
+        "ky-thuat-xet-nghiem-y-hoc"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–14tr/tháng; dược sĩ phụ trách chuyên môn, trình dược viên có kinh nghiệm hoặc làm sản xuất chuẩn quốc tế cao hơn đáng kể. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "chiến lược phát triển ngành dược VN",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "báo cáo thị trường dược",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-xet-nghiem-y-hoc",
+      "ten_nganh": "Kỹ thuật Xét nghiệm Y học",
+      "nhom_nganh": "y_duoc",
+      "mo_ta": "Ngành đứng sau mọi chẩn đoán: lấy mẫu, vận hành máy phân tích, trả kết quả xét nghiệm máu, vi sinh, sinh hoá. Bác sĩ quyết định dựa trên con số — người xét nghiệm là người bảo đảm con số đó đúng.",
+      "bigFiveProfile": {
+        "O": 50,
+        "C": 85,
+        "E": 35,
+        "A": 55,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "B00"
+      ],
+      "market_anchor": "local",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Nhu cầu xét nghiệm tăng theo già hoá dân số và y học dự phòng, NHƯNG tự động hoá phòng lab đi rất nhanh: máy móc hiện đại tự phân tích, AI đọc kết quả sơ bộ — một kỹ thuật viên vận hành được lượng mẫu gấp nhiều lần trước. Nhánh sống khoẻ: kiểm soát chất lượng, vi sinh – giải phẫu bệnh cần tay nghề, và quản lý phòng lab đạt chuẩn quốc tế.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Phân tích mẫu thường quy trên máy tự động",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Đọc và trả kết quả trong ngưỡng bình thường",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Lấy mẫu trực tiếp trên bệnh nhân (trẻ em, người già, ca khó)",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Phát hiện kết quả bất thường do lỗi mẫu, lỗi máy — trước khi nó thành chẩn đoán sai",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Kiểm soát chất lượng, bảo đảm phòng lab đạt chuẩn",
+            "muc_ai": "thap"
+          }
+        ],
+        "phan_con_nguoi": "Máy phân tích nghìn mẫu không mỏi, nhưng không tự hỏi 'kết quả này có vô lý so với bệnh nhân không?'. Người xét nghiệm giỏi là chốt chặn cuối giữa một con số sai và một phác đồ điều trị sai — vai trò càng quan trọng khi máy càng làm nhiều."
+      },
+      "fde_version": "Kỹ thuật viên xét nghiệm thực chiến: người mang được năng lực xét nghiệm về phòng khám tuyến huyện, điểm lấy mẫu lưu động vùng sâu — nơi thiết bị hạn chế, phải tự thiết kế quy trình bảo quản, vận chuyển mẫu về tuyến trên sao cho kết quả vẫn tin được.",
+      "duong_chuyen_huong": [
+        "dieu-duong",
+        "duoc-hoc",
+        "khoa-hoc-du-lieu"
+      ],
+      "muc_luong_tham_khao": "VN hệ công lập theo ngạch bậc; lab tư nhân và chuỗi xét nghiệm trả 9–18tr/tháng tuỳ tay nghề và chứng chỉ. Cập nhật 07/2026 — cần đối chiếu.",
+      "sources": [
+        {
+          "title": "xu hướng tự động hoá lab",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "quy hoạch nhân lực y tế",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "giao-duc-tieu-hoc",
+      "ten_nganh": "Giáo dục Tiểu học",
+      "nhom_nganh": "su_pham",
+      "mo_ta": "Ngành đào tạo giáo viên dạy trẻ 6–11 tuổi — người đặt những viên gạch đầu tiên: đọc, viết, tính toán, và quan trọng hơn cả là thói quen học và niềm tin vào bản thân của một đứa trẻ.",
+      "bigFiveProfile": {
+        "O": 55,
+        "C": 75,
+        "E": 65,
+        "A": 85,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "C00",
+        "D01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Giáo viên tiểu học nằm trong nhóm thiếu hụt kéo dài của ngành giáo dục VN, đặc biệt vùng khó khăn; chính sách hỗ trợ sinh viên sư phạm (học phí + sinh hoạt phí) làm ngành hấp dẫn hơn với học sinh gia đình khó khăn. Lưu ý dài hạn: tỷ suất sinh giảm sẽ giảm dần số trẻ trong 10–15 năm tới — nhưng thiếu hụt hiện tại còn lớn hơn tác động đó trong tầm nhìn một thế hệ nghề.",
+      "aiImpact": {
+        "tong_quan": "rat_thap",
+        "dau_viec": [
+          {
+            "ten": "Soạn giáo án, phiếu bài tập, học liệu",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Chấm bài, theo dõi tiến bộ từng em",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Đứng lớp, giữ nhịp và cảm xúc của 35 đứa trẻ",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Nhận ra một em 'có chuyện' ở nhà qua ánh mắt buổi sáng",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Làm việc với phụ huynh, xây niềm tin gia đình – nhà trường",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Trẻ 7 tuổi không học từ màn hình cách trở thành con người — chúng học từ một con người. AI gánh phần giáo án, chấm bài để cô thầy làm phần không máy nào làm được: yêu thương có phương pháp. Đây là một trong những nghề an toàn nhất trước AI, theo chính các báo cáo về tương lai việc làm."
+      },
+      "fde_version": "Giáo viên cắm bản thực chiến: lớp ghép hai ba trình độ, học sinh nhiều dân tộc, thiếu đồ dùng dạy học — người thiết kế được bài học từ vật liệu địa phương và dùng AI trên điện thoại làm trợ giảng chính là nhà giải quyết vấn đề thực thụ. Tây Nguyên có hàng trăm điểm trường như vậy đang chờ.",
+      "duong_chuyen_huong": [
+        "su-pham-toan",
+        "su-pham-tieng-anh",
+        "tam-ly-hoc"
+      ],
+      "muc_luong_tham_khao": "Lương giáo viên theo ngạch bậc, đã được cải thiện theo lộ trình cải cách tiền lương; sinh viên sư phạm được hỗ trợ học phí và sinh hoạt phí theo quy định. Cập nhật 07/2026 — cần đối chiếu chính sách mới nhất.",
+      "sources": [
+        {
+          "title": "thống kê thiếu giáo viên của Bộ GD&ĐT",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "Nghị định hỗ trợ sinh viên sư phạm",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "su-pham-toan",
+      "ten_nganh": "Sư phạm Toán học",
+      "nhom_nganh": "su_pham",
+      "mo_ta": "Ngành đào tạo giáo viên Toán THCS–THPT. Toán là môn xương sống của thời đại dữ liệu và AI — và người dạy được tư duy toán (chứ không chỉ giải đề) đang quý hơn bao giờ hết.",
+      "bigFiveProfile": {
+        "O": 65,
+        "C": 80,
+        "E": 55,
+        "A": 65,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Toán là môn thiếu giáo viên giỏi ổn định, nhu cầu càng tăng khi giáo dục STEM và tin học được đẩy mạnh trong chương trình mới. Nghề có 'lối thoát kép': giáo viên toán giỏi chuyển sang dạy khoa học dữ liệu, luyện tư duy lập trình rất tự nhiên.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Soạn đề, tạo bài tập phân hoá theo trình độ",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Giải bài và trình bày lời giải mẫu",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Chẩn đoán VÌ SAO một học sinh cụ thể không hiểu — lỗ hổng nằm ở lớp nào",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Truyền cảm hứng để học sinh không sợ toán",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Dạy học sinh dùng AI để học toán thay vì để trốn học toán",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI giải toán giỏi hơn mọi giáo viên — và điều đó làm nghề dạy toán quan trọng HƠN chứ không kém đi: khi máy giải hộ, thứ duy nhất còn giá trị là đứa trẻ có tư duy hay không. Người dạy được tư duy, chẩn đoán được lỗ hổng và thắp được sự tự tin là người AI không chạm tới."
+      },
+      "fde_version": "Giáo viên toán thực chiến: người nhận một lớp 'mất gốc' mà ai cũng chê, tự chẩn đoán từng em hổng ở đâu, thiết kế lộ trình riêng bằng công cụ AI và kéo cả lớp qua kỳ thi — bài toán không có trong bất kỳ giáo trình sư phạm nào, phải giải bằng quan sát và ứng biến.",
+      "duong_chuyen_huong": [
+        "khoa-hoc-du-lieu",
+        "giao-duc-tieu-hoc",
+        "khoa-hoc-may-tinh"
+      ],
+      "muc_luong_tham_khao": "Lương theo ngạch bậc giáo viên; giáo viên toán giỏi có thêm nguồn thu đáng kể từ dạy thêm hợp pháp, luyện thi, dạy online. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "thống kê nhu cầu giáo viên theo môn của Bộ GD&ĐT",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "định hướng giáo dục STEM",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "su-pham-tieng-anh",
+      "ten_nganh": "Sư phạm Tiếng Anh",
+      "nhom_nganh": "su_pham",
+      "mo_ta": "Ngành đào tạo giáo viên tiếng Anh phổ thông. Đang đứng giữa một câu hỏi lớn: khi AI dịch và trò chuyện mọi ngôn ngữ tức thì, người ta học tiếng Anh để làm gì — và câu trả lời quyết định tương lai của nghề này.",
+      "bigFiveProfile": {
+        "O": 60,
+        "C": 75,
+        "E": 65,
+        "A": 75,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "D01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Hai lực kéo ngược chiều: tiếng Anh được đưa dần thành ngôn ngữ thứ hai trong trường học VN → nhu cầu giáo viên tăng trong 5–10 năm tới; nhưng dài hạn, AI dịch – luyện nói làm giá trị của việc 'chỉ biết tiếng Anh' giảm. Nhánh sống khoẻ: giáo viên dạy được TƯ DUY và giao tiếp thật qua ngôn ngữ, biết dùng AI làm trợ giảng cá nhân hoá cho từng em.",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Soạn bài, tạo bài tập ngữ pháp – từ vựng",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Chấm bài viết, chữa phát âm cơ bản",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Tạo môi trường lớp học để học sinh DÁM nói",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Hiểu vì sao một em sợ tiếng Anh và gỡ đúng nút đó",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Dạy học sinh dùng AI luyện tiếng Anh mỗi ngày thay vì lệ thuộc phiên dịch máy",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI luyện phát âm 24/7 không mệt — nhưng một đứa trẻ vùng cao chưa từng dám mở miệng nói tiếng Anh cần một người thầy tin mình trước khi cần một cái máy giỏi. Nghề này chuyển từ 'người biết tiếng Anh hơn học sinh' sang 'người thiết kế hành trình để học sinh tự tin dùng ngôn ngữ' — vai sau AI không đóng được."
+      },
+      "fde_version": "Giáo viên tiếng Anh thực chiến: nhận những lớp mà mặt bằng đầu vào gần như con số 0, tự thiết kế lộ trình từ tài nguyên miễn phí + AI, và đo thành công không bằng điểm thi mà bằng số học sinh dám cất lời. Ở Tây Nguyên, khoảng cách tiếng Anh giữa buôn làng và thành phố chính là bài toán thực địa lớn nhất của nghề.",
+      "duong_chuyen_huong": [
+        "ngon-ngu-anh",
+        "giao-duc-tieu-hoc",
+        "tam-ly-hoc"
+      ],
+      "muc_luong_tham_khao": "Lương theo ngạch bậc giáo viên; giáo viên tiếng Anh có thêm dư địa dạy trung tâm, dạy online lớn hơn hầu hết các môn. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "đề án ngoại ngữ quốc gia",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "xu hướng tuyển giáo viên tiếng Anh các tỉnh",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "luat",
+      "ten_nganh": "Luật",
+      "nhom_nganh": "xa_hoi_nhan_van",
+      "mo_ta": "Ngành về quy tắc vận hành của xã hội: hợp đồng, tranh chấp, quyền và nghĩa vụ. Học luật là học cách tư duy chặt chẽ bằng ngôn ngữ — và xã hội càng phức tạp (kể cả vì AI), càng cần người giỏi luật.",
+      "bigFiveProfile": {
+        "O": 60,
+        "C": 80,
+        "E": 60,
+        "A": 55,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "C00",
+        "D01",
+        "A01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Nhu cầu pháp lý tăng theo độ phức tạp của nền kinh tế: doanh nghiệp nhiều hơn, giao dịch xuyên biên giới nhiều hơn, và chính AI đẻ ra cả một mảng luật mới (dữ liệu cá nhân, bản quyền AI, trách nhiệm thuật toán). Lưu ý trung thực: nghề phân tầng mạnh — cử nhân luật đại trà cạnh tranh gắt, luật sư có chuyên môn sâu và chứng chỉ hành nghề thì khan hiếm.",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Tra cứu văn bản, án lệ, soạn hợp đồng theo mẫu",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Rà soát hồ sơ, tài liệu số lượng lớn",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Xây chiến lược cho một vụ việc cụ thể",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Tranh tụng, đàm phán, thuyết phục con người",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Chịu trách nhiệm nghề nghiệp trước khách hàng và pháp luật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI đọc nghìn trang hồ sơ trong một phút — và thỉnh thoảng bịa ra án lệ không tồn tại. Nghề luật tương lai: máy làm phần đọc, người làm phần tin được — phán đoán, chiến lược, và cái tên ký dưới văn bản chịu trách nhiệm trước toà."
+      },
+      "fde_version": "Luật sư thực chiến của cộng đồng: người mang hiểu biết pháp lý về nơi thiếu nó nhất — nông dân ký hợp đồng bao tiêu bị ép giá, hộ kinh doanh không biết đăng ký thế nào, tranh chấp đất đai kéo dài. Mỗi vụ việc là một mớ bòng bong thật, không có đề bài sạch như giáo trình.",
+      "duong_chuyen_huong": [
+        "quan-tri-kinh-doanh",
+        "an-toan-thong-tin",
+        "bao-chi"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm tập sự 6–10tr/tháng (giai đoạn học nghề vất vả); luật sư có chứng chỉ và chuyên môn sâu tăng mạnh, phân hoá rất lớn. Nghề tích luỹ dài hạn. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "số liệu đoàn luật sư",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "các luật mới về dữ liệu, giao dịch điện tử",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "tam-ly-hoc",
+      "ten_nganh": "Tâm lý học",
+      "nhom_nganh": "xa_hoi_nhan_van",
+      "mo_ta": "Ngành khoa học về hành vi và tâm trí con người: tham vấn học đường, trị liệu, tâm lý tổ chức. Khi xã hội giàu lên và áp lực tinh thần tăng theo, đây là một trong những ngành xã hội có đà tăng trưởng rõ nhất.",
+      "bigFiveProfile": {
+        "O": 70,
+        "C": 65,
+        "E": 55,
+        "A": 85,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "B00",
+        "C00",
+        "D01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nhu cầu chăm sóc sức khoẻ tinh thần tăng mạnh sau đại dịch và chưa có dấu hiệu dừng; trường học VN được yêu cầu có tham vấn học đường; doanh nghiệp bắt đầu tuyển tâm lý tổ chức. Nghịch lý thời AI: con người nói chuyện với máy nhiều hơn → nhu cầu được một CON NGƯỜI lắng nghe càng quý. Lưu ý: hành nghề trị liệu cần học sau đại học — đường dài.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Chấm và diễn giải trắc nghiệm tâm lý chuẩn hoá",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Ghi chép, tóm tắt phiên làm việc",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Xây dựng liên minh trị liệu — mối quan hệ tin cậy làm nên hiệu quả",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Nhận diện khủng hoảng và can thiệp đúng lúc",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Làm việc với gia đình, nhà trường quanh một ca cụ thể",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Chatbot tâm sự được lúc 2 giờ sáng — và điều đó có giá trị — nhưng nghiên cứu trị liệu nhiều thập kỷ chỉ ra yếu tố chữa lành mạnh nhất là MỐI QUAN HỆ giữa hai con người. AI là công cụ sàng lọc và hỗ trợ; sự hiện diện, sự tin cậy và trách nhiệm đạo đức với một con người đang tổn thương thì không uỷ quyền được."
+      },
+      "fde_version": "Nhà tâm lý học đường thực chiến: một mình phụ trách cả nghìn học sinh của một trường vùng khó, tự thiết kế hệ thống sàng lọc bằng công cụ số, ưu tiên ca nặng, kéo giáo viên và phụ huynh vào cuộc — làm nghề trong điều kiện thiếu đủ thứ trừ vấn đề.",
+      "duong_chuyen_huong": [
+        "giao-duc-tieu-hoc",
+        "dieu-duong",
+        "quan-tri-kinh-doanh"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm 8–12tr/tháng (học đường, doanh nghiệp); nhà trị liệu có đào tạo sau đại học và giờ bay thực hành thu nhập tốt hơn đáng kể. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "quy định tham vấn học đường",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "ngon-ngu-anh",
+      "ten_nganh": "Ngôn ngữ Anh",
+      "nhom_nganh": "xa_hoi_nhan_van",
+      "mo_ta": "Ngành nghiên cứu và sử dụng tiếng Anh chuyên sâu: biên – phiên dịch, tiếng Anh thương mại, giảng dạy. Là ngành chịu tác động trực diện nhất của AI trong cả danh mục này — và vì thế cần chiến lược học rõ ràng nhất.",
+      "bigFiveProfile": {
+        "O": 65,
+        "C": 65,
+        "E": 65,
+        "A": 65,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "D01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "thu_hep",
+      "suc_song_ghi_chu": "Nói thẳng để bạn quyết định sáng suốt: Từ năm 2012, các đại học Trung Quốc đã bổ sung khoảng 21.000 chương trình đào tạo và hủy hoặc tạm dừng khoảng 12.000 chương trình không còn phù hợp; các ngành ngoại ngữ đơn thuần nằm trong nhóm bị rà soát mạnh khi AI dịch thuật phát triển — khảo sát 70 đại học TQ ghi nhận cắt giảm hàng loạt ngành tiếng Nhật, tiếng Đức và biên–phiên dịch. Biên dịch tài liệu thông thường đang là một trong những việc bị thay thế nhanh nhất (WEF 2025). NHƯNG: tiếng Anh + một chuyên môn khác (kinh doanh, kỹ thuật, du lịch, pháp lý) vẫn là tổ hợp rất mạnh — vấn đề là đừng để ngoại ngữ là kỹ năng DUY NHẤT. Nếu bạn yêu ngôn ngữ, hãy đọc kỹ phần 'đường chuyển hướng'.",
+      "aiImpact": {
+        "tong_quan": "rat_cao",
+        "dau_viec": [
+          {
+            "ten": "Biên dịch tài liệu thông thường",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Phiên dịch hội thoại cơ bản",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Dịch nội dung đòi hỏi văn hoá, sắc thái, sáng tạo (phim, văn học, thương hiệu)",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Phiên dịch cấp cao: đàm phán, ngoại giao — nơi một từ sai là đổ vỡ",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Làm cầu nối văn hoá thật sự giữa hai bên đối tác",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI dịch NGHĨA rất giỏi nhưng vẫn vụng về Ý — tầng văn hoá, sự tế nhị, điều không được nói ra. Người còn trụ vững trong nghề ngôn ngữ là người bán sự thấu hiểu giữa hai nền văn hoá, không phải bán bản dịch. Và quan trọng nhất: giỏi tiếng Anh vẫn là siêu năng lực để học mọi thứ khác nhanh hơn — hãy dùng nó làm bệ phóng, đừng làm đích đến."
+      },
+      "fde_version": "Người cầu nối thực chiến: đi cùng đoàn doanh nghiệp nông sản Tây Nguyên gặp khách quốc tế — không chỉ dịch lời, mà đọc không khí phòng họp, tư vấn cho cả hai bên hiểu nhau thật, và xử lý khoảnh khắc hiểu lầm văn hoá mà máy dịch không nhìn thấy.",
+      "duong_chuyen_huong": [
+        "su-pham-tieng-anh",
+        "marketing",
+        "logistics-quan-ly-chuoi-cung-ung"
+      ],
+      "muc_luong_tham_khao": "Phân hoá cực mạnh: biên dịch thông thường thu nhập giảm; phiên dịch cấp cao và người kết hợp ngoại ngữ + chuyên môn khác vẫn được trả rất tốt. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "Bộ Giáo dục Trung Quốc — thống kê điều chỉnh chương trình đào tạo từ 2012",
+          "url": "https://en.moe.gov.cn/news/media_highlights/202501/t20250121_1176522.html",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "SCMP — China's universities cut 12,000 'obsolete' degrees amid race to embrace AI era (dẫn số liệu Bộ GD TQ qua Tân Hoa Xã)",
+          "url": "https://www.scmp.com/economy/china-economy/article/3356913/chinas-universities-cut-12000-obsolete-degrees-amid-race-embrace-ai-era",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO) — xác nhận link nguồn MOE + SCMP 2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "nong-nghiep-cong-nghe-cao",
+      "ten_nganh": "Nông nghiệp Công nghệ cao",
+      "nhom_nganh": "nong_lam",
+      "mo_ta": "Ngành đưa cảm biến, dữ liệu, tự động hoá và cả AI vào trồng trọt, chăn nuôi. Ở Tây Nguyên — thủ phủ cà phê, sầu riêng, hồ tiêu của cả nước — đây là ngành học ngay trên sân nhà mình.",
+      "bigFiveProfile": {
+        "O": 65,
+        "C": 70,
+        "E": 50,
+        "A": 55,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "B00"
+      ],
+      "market_anchor": "local",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nông sản VN xuất khẩu kỷ lục nhiều năm liên tiếp, trong khi lao động nông nghiệp già hoá — nhu cầu người trẻ biết công nghệ rất lớn. Các trường (Nông Lâm TP.HCM, Học viện NN, ĐH Tây Nguyên) mở rộng đào tạo hướng CNC. Lưu ý: 'nông nghiệp truyền thống thuần tuý' mới là nhánh thu hẹp; nhánh CNC đang mở rộng.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Theo dõi sâu bệnh, dinh dưỡng cây trồng bằng ảnh/cảm biến",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Ghi chép nhật ký canh tác, truy xuất nguồn gốc",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Vận hành, hiệu chỉnh hệ thống tưới/nhà màng cho từng vườn cụ thể",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Xử lý sự cố ngoài đồng ruộng (thời tiết, dịch bệnh bùng phát)",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Làm việc với nông dân để chuyển giao kỹ thuật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Robot còn rất vụng trong thế giới vật lý lộn xộn: mỗi vườn cà phê một kiểu đất, một kiểu bệnh, một ông chủ vườn với thói quen riêng. AI đưa ra khuyến nghị — nhưng người đứng giữa vườn quyết định và chịu trách nhiệm với cả vụ mùa."
+      },
+      "fde_version": "Kỹ sư nông nghiệp thực chiến: người xuống tận vườn của nông dân, chẩn đoán vì sao năng suất thấp, lắp và tinh chỉnh giải pháp cho ĐÚNG vườn đó — không có hai vườn giống nhau. Đây gần như là định nghĩa gốc của 'forward deployed' áp vào nông nghiệp, và Tây Nguyên là thị trường khổng lồ cho vai trò này.",
+      "duong_chuyen_huong": [
+        "cong-nghe-thuc-pham",
+        "thu-y",
+        "logistics-quan-ly-chuoi-cung-ung"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–14tr/tháng; kỹ sư có kinh nghiệm tại doanh nghiệp nông nghiệp lớn hoặc tự làm chủ trang trại CNC: thu nhập rất biến động theo mùa vụ và quy mô. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "đề án tuyển sinh các trường 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "số liệu xuất khẩu nông sản Bộ NN&PTNT",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "thu-y",
+      "ten_nganh": "Thú y",
+      "nhom_nganh": "nong_lam",
+      "mo_ta": "Ngành chăm sóc sức khoẻ động vật: từ thú cưng ở đô thị đến đàn gia súc, gia cầm — mạch máu của kinh tế nông nghiệp. Hai thị trường rất khác nhau trong cùng một tấm bằng, và cả hai đều đang lên.",
+      "bigFiveProfile": {
+        "O": 55,
+        "C": 75,
+        "E": 45,
+        "A": 75,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "B00"
+      ],
+      "market_anchor": "local",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Hai động lực bền: chăn nuôi công nghiệp hoá cần bác sĩ thú y kiểm soát dịch bệnh (bài học đắt giá từ dịch tả lợn, cúm gia cầm), và tầng lớp trung lưu nuôi thú cưng bùng nổ kéo theo hệ thống phòng khám thú y ở đô thị. Tây Nguyên với đàn gia súc lớn luôn thiếu thú y cơ sở.",
+      "aiImpact": {
+        "tong_quan": "rat_thap",
+        "dau_viec": [
+          {
+            "ten": "Theo dõi sức khoẻ đàn qua cảm biến, cảnh báo sớm dịch bệnh",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Quản lý hồ sơ tiêm phòng, lịch điều trị",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Khám và điều trị trực tiếp trên con vật — bệnh nhân không biết nói",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Phẫu thuật, đỡ đẻ, xử lý cấp cứu tại trại",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Tư vấn và trấn an chủ vật nuôi",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Bệnh nhân của thú y không mô tả được triệu chứng — chẩn đoán dựa trên đôi mắt, đôi tay và kinh nghiệm đọc cơ thể con vật. AI cảnh báo sớm rất hữu ích, nhưng từ cảnh báo đến mũi tiêm đúng lúc là khoảng cách chỉ con người đi được."
+      },
+      "fde_version": "Bác sĩ thú y thực chiến: người mà cả một vùng chăn nuôi gọi lúc nửa đêm khi đàn bò có dấu hiệu lạ — đến trại, chẩn đoán trong điều kiện thiếu xét nghiệm, quyết định cách ly hay điều trị, và chặn một ổ dịch trước khi nó thành thảm hoạ kinh tế của cả xã.",
+      "duong_chuyen_huong": [
+        "nong-nghiep-cong-nghe-cao",
+        "cong-nghe-thuc-pham",
+        "dieu-duong"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm 8–13tr/tháng; bác sĩ thú y giỏi ở phòng khám thú cưng đô thị hoặc trại chăn nuôi lớn cao hơn đáng kể; tự mở phòng khám là con đường phổ biến. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "chiến lược phát triển chăn nuôi",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "tăng trưởng thị trường thú cưng VN",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "cong-nghe-thuc-pham",
+      "ten_nganh": "Công nghệ Thực phẩm",
+      "nhom_nganh": "nong_lam",
+      "mo_ta": "Ngành biến nông sản thành sản phẩm: chế biến, bảo quản, kiểm định an toàn thực phẩm, phát triển sản phẩm mới. Là mắt xích quyết định để cà phê, trái cây Tây Nguyên bán được giá gấp nhiều lần thay vì xuất thô.",
+      "bigFiveProfile": {
+        "O": 60,
+        "C": 80,
+        "E": 45,
+        "A": 55,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "B00"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "on_dinh",
+      "suc_song_ghi_chu": "Định hướng lớn của nông nghiệp VN là chuyển từ xuất thô sang chế biến sâu — chính sách và vốn FDI đều đổ về hướng này; tiêu chuẩn an toàn thực phẩm ngày càng chặt tạo nhu cầu nhân lực kiểm định. Ngành gắn trực tiếp với thế mạnh nông sản Tây Nguyên.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Giám sát thông số dây chuyền chế biến",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Ghi chép hồ sơ chất lượng, truy xuất nguồn gốc",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Nếm, đánh giá cảm quan và phát triển công thức sản phẩm mới",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Xử lý sự cố chất lượng trên dây chuyền thật (mẻ hỏng, nhiễm khuẩn)",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Chịu trách nhiệm công bố an toàn thực phẩm trước pháp luật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Vị giác, khứu giác và phán đoán 'mẻ này có gì đó không ổn' vẫn là công cụ chưa số hoá được. Và giống mọi ngành liên quan sức khoẻ con người: máy đo được chỉ số, nhưng chữ ký chịu trách nhiệm trên giấy công bố chất lượng phải là của một con người."
+      },
+      "fde_version": "Kỹ sư thực phẩm thực chiến: người giúp một hợp tác xã cà phê hay nhà vườn sầu riêng xây quy trình chế biến – bảo quản đạt chuẩn xuất khẩu ngay tại chỗ, với thiết bị vừa túi tiền — biến kiến thức nhà máy lớn thành giải pháp cho cơ sở nhỏ. Đây là mảnh ghép còn thiếu của cả vùng nguyên liệu Tây Nguyên.",
+      "duong_chuyen_huong": [
+        "nong-nghiep-cong-nghe-cao",
+        "duoc-hoc",
+        "logistics-quan-ly-chuoi-cung-ung"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm 8–13tr/tháng; QA/QC và R&D tại doanh nghiệp FDI hoặc công ty thực phẩm lớn 15–30tr. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "chiến lược phát triển nông nghiệp",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "số liệu FDI chế biến thực phẩm",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "thiet-ke-do-hoa",
+      "ten_nganh": "Thiết kế Đồ hoạ",
+      "nhom_nganh": "nghe_thuat_truyen_thong",
+      "mo_ta": "Ngành giao tiếp bằng hình ảnh: nhận diện thương hiệu, bao bì, giao diện số, ấn phẩm. Là ngành sáng tạo bị AI tạo ảnh chấn động mạnh nhất — và cũng là nơi đang định nghĩa lại thế nào là 'người thiết kế'.",
+      "bigFiveProfile": {
+        "O": 85,
+        "C": 60,
+        "E": 45,
+        "A": 55,
+        "S": 55
+      },
+      "to_hop_mon": [
+        "H00",
+        "D01",
+        "C00"
+      ],
+      "market_anchor": "global",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Case điển hình toàn cầu: một đại học tại Thượng Hải dừng tuyển ngành thiết kế sản phẩm với lý do công khai là AI đã làm thay phần lớn kỹ năng đồ hoạ cơ bản. Việc 'thợ vẽ theo yêu cầu' thu hẹp rất nhanh. NHƯNG nhu cầu thiết kế TỐT không giảm — thương hiệu vẫn cần khác biệt giữa biển nội dung AI na ná nhau. Nhánh sống khoẻ: giám đốc sáng tạo tư duy hệ thống nhận diện, thiết kế trải nghiệm, và người điều khiển AI như một đội hoạ sĩ.",
+      "aiImpact": {
+        "tong_quan": "rat_cao",
+        "dau_viec": [
+          {
+            "ten": "Vẽ minh hoạ, dựng hình ảnh theo mô tả",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Biến thể thiết kế hàng loạt (banner, resize, mockup)",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Xây dựng hệ thống nhận diện thương hiệu nhất quán, có câu chuyện",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Hiểu khách hàng và văn hoá để chọn hướng thị giác ĐÚNG",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Bảo vệ ý tưởng, thuyết phục khách hàng trước các lựa chọn",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI tạo ra một nghìn phương án trong một phút — và chính điều đó làm nghề đổi bản chất: giá trị không còn ở việc TẠO RA hình ảnh mà ở việc BIẾT CHỌN và biết vì sao. Gu thẩm mỹ, sự am hiểu văn hoá và tư duy thương hiệu trở thành phần đắt nhất của nghề. Người thiết kế tương lai chỉ huy AI, không cạnh tranh với nó."
+      },
+      "fde_version": "Nhà thiết kế thực chiến: người ngồi với một thương hiệu nông sản địa phương chưa có gì ngoài sản phẩm tốt — sống cùng câu chuyện của họ, rồi dùng dàn công cụ AI dựng cả bộ nhận diện, bao bì, kênh bán trong thời gian mà trước đây cần cả một agency. Một người + AI = một xưởng thiết kế, nếu người đó có gu và hiểu khách.",
+      "duong_chuyen_huong": [
+        "truyen-thong-da-phuong-tien",
+        "marketing",
+        "cong-nghe-thong-tin"
+      ],
+      "muc_luong_tham_khao": "Phân hoá dữ dội: thiết kế cơ bản thu nhập giảm do cạnh tranh AI; art director, brand designer có tư duy chiến lược vẫn được trả cao. Danh mục dự án thật quan trọng hơn bằng cấp. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "SCMP — China's universities cut 12,000 'obsolete' degrees amid race to embrace AI era (dẫn số liệu Bộ GD TQ qua Tân Hoa Xã)",
+          "url": "https://www.scmp.com/economy/china-economy/article/3356913/chinas-universities-cut-12000-obsolete-degrees-amid-race-embrace-ai-era",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "khảo sát ngành sáng tạo 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "truyen-thong-da-phuong-tien",
+      "ten_nganh": "Truyền thông Đa phương tiện",
+      "nhom_nganh": "nghe_thuat_truyen_thong",
+      "mo_ta": "Ngành kể chuyện bằng nhiều chất liệu: video, hình ảnh, âm thanh, nội dung số, mạng xã hội. Ngành 'trẻ' nhất danh mục này — sinh ra cùng internet và đang lột xác lần nữa cùng AI.",
+      "bigFiveProfile": {
+        "O": 80,
+        "C": 60,
+        "E": 70,
+        "A": 60,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "D01",
+        "C00",
+        "A01"
+      ],
+      "market_anchor": "mixed",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Nhu cầu nội dung số tiếp tục tăng (mọi tổ chức đều phải hiện diện online), nhưng chuỗi sản xuất bị AI nén lại: quay – dựng – lồng tiếng – đồ hoạ đều tự động hoá được phần lớn, một người làm được việc của cả ê-kíp. Vị trí 'thợ dựng, thợ quay cơ bản' thu hẹp; người lên ý tưởng, đạo diễn nội dung và hiểu nền tảng phân phối lại càng giá trị.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Dựng video, cắt ghép, làm phụ đề",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Tạo hình ảnh, hiệu ứng, giọng đọc",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Lên ý tưởng và kịch bản có góc nhìn riêng",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Quay và kể những câu chuyện thật với con người thật",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Xây dựng cộng đồng khán giả tin và theo mình lâu dài",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Khi AI làm được video 'đẹp', thứ khan hiếm trở thành video THẬT — câu chuyện có con người thật, bối cảnh thật, cảm xúc thật. Khán giả đang mệt với nội dung tổng hợp; người kể chuyện có mặt tại hiện trường, có góc nhìn riêng và có uy tín cá nhân là tài sản không sao chép được."
+      },
+      "fde_version": "Người kể chuyện thực chiến: về tận vườn, tận xưởng, tận lễ hội của Tây Nguyên — nơi chưa từng có ê-kíp truyền thông nào đặt chân — và một mình với chiếc điện thoại + dàn công cụ AI, đưa những câu chuyện đó ra thế giới. Chất liệu thật là lợi thế tuyệt đối của người địa phương.",
+      "duong_chuyen_huong": [
+        "marketing",
+        "bao-chi",
+        "thiet-ke-do-hoa"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm 8–13tr/tháng tại agency/doanh nghiệp; người làm nội dung có kênh riêng hoặc chuyên môn đạo diễn – chiến lược thu nhập rất biến động nhưng trần cao. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "khảo sát ngành sáng tạo nội dung 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "bao-chi",
+      "ten_nganh": "Báo chí",
+      "nhom_nganh": "nghe_thuat_truyen_thong",
+      "mo_ta": "Ngành tìm, kiểm chứng và kể sự thật cho công chúng. Đang chịu sức ép kép — kinh tế báo chí khó khăn và AI tạo tin tự động — nhưng cũng chính vì thế mà phần lõi của nghề chưa bao giờ cần thiết hơn.",
+      "bigFiveProfile": {
+        "O": 75,
+        "C": 65,
+        "E": 70,
+        "A": 60,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "C00",
+        "D01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Trung thực kép: số vị trí phóng viên biên chế thu hẹp nhiều năm nay (báo in suy giảm, toà soạn tinh gọn), tin tổng hợp thường quy bị AI làm thay. Nhưng thời tin giả và nội dung AI tràn ngập, kỹ năng lõi của báo chí — kiểm chứng, điều tra, phỏng vấn, đạo đức thông tin — lại thành kỹ năng đắt giá dùng được ở nhiều nghề: truyền thông tổ chức, sản xuất nội dung chuyên sâu, nghiên cứu. Học báo chí hôm nay = học nghề xử lý sự thật, không chỉ học vào toà soạn.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Viết tin thường quy từ thông cáo, dữ liệu có sẵn",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Tóm tắt, biên tập cơ bản, gỡ băng phỏng vấn",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Kiểm chứng thông tin trong biển tin giả và nội dung AI",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Điều tra: theo đuổi câu chuyện chưa ai kể, thuyết phục nguồn tin mở lời",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Có mặt tại hiện trường và chịu trách nhiệm về điều mình đăng",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "AI viết tin nhanh hơn mọi phóng viên — nhưng không biết gõ cửa nhà ai, không tạo được lòng tin để một người dám kể sự thật, và không chịu trách nhiệm khi đăng sai. Trong thế giới ngập nội dung máy tạo, chữ ký của một con người dám bảo chứng cho sự thật trở thành thứ hiếm — và hiếm thì có giá."
+      },
+      "fde_version": "Người làm báo thực chiến: phóng viên thường trú một mình cả địa bàn Tây Nguyên — tự phát hiện đề tài từ đời sống buôn làng, tự quay, tự viết, tự kiểm chứng bằng công cụ AI, và là người duy nhất kể được những câu chuyện mà không toà soạn nào ở Hà Nội hay TP.HCM với tới.",
+      "duong_chuyen_huong": [
+        "truyen-thong-da-phuong-tien",
+        "marketing",
+        "luat"
+      ],
+      "muc_luong_tham_khao": "Khởi điểm tại toà soạn 7–12tr/tháng cộng nhuận bút; người làm nội dung chuyên sâu, truyền thông tổ chức có kinh nghiệm báo chí được trả tốt hơn mặt bằng. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "xu hướng chuyển đổi số báo chí VN",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "báo cáo Reuters Institute",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "catalog_version": "1.1.0",
+  "updated_at": "2026-07-19",
+  "majors": [
+    {
+      "id": "khoa-hoc-may-tinh",
+      "ten_chuan": "Khoa học Máy tính",
+      "cac_ten_khac": [],
+      "nhom_nganh": "cong_nghe",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "cong-nghe-thong-tin",
+      "ten_chuan": "Công nghệ Thông tin",
+      "cac_ten_khac": [],
+      "nhom_nganh": "cong_nghe",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "khoa-hoc-du-lieu",
+      "ten_chuan": "Khoa học Dữ liệu",
+      "cac_ten_khac": [],
+      "nhom_nganh": "cong_nghe",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "tri-tue-nhan-tao",
+      "ten_chuan": "Trí tuệ Nhân tạo",
+      "cac_ten_khac": [],
+      "nhom_nganh": "cong_nghe",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "an-toan-thong-tin",
+      "ten_chuan": "An toàn Thông tin",
+      "cac_ten_khac": [],
+      "nhom_nganh": "cong_nghe",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "cong-nghe-vi-mach-ban-dan",
+      "ten_chuan": "Công nghệ Vi mạch Bán dẫn",
+      "cac_ten_khac": [],
+      "nhom_nganh": "cong_nghe",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-co-dien-tu",
+      "ten_chuan": "Kỹ thuật Cơ điện tử",
+      "cac_ten_khac": [],
+      "nhom_nganh": "ky_thuat",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-dien-dien-tu",
+      "ten_chuan": "Kỹ thuật Điện – Điện tử",
+      "cac_ten_khac": [],
+      "nhom_nganh": "ky_thuat",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-o-to",
+      "ten_chuan": "Kỹ thuật Ô tô",
+      "cac_ten_khac": [],
+      "nhom_nganh": "ky_thuat",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-xay-dung",
+      "ten_chuan": "Kỹ thuật Xây dựng",
+      "cac_ten_khac": [],
+      "nhom_nganh": "ky_thuat",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "quan-tri-kinh-doanh",
+      "ten_chuan": "Quản trị Kinh doanh",
+      "cac_ten_khac": [],
+      "nhom_nganh": "kinh_te",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "marketing",
+      "ten_chuan": "Marketing",
+      "cac_ten_khac": [],
+      "nhom_nganh": "kinh_te",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ke-toan",
+      "ten_chuan": "Kế toán",
+      "cac_ten_khac": [],
+      "nhom_nganh": "kinh_te",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "logistics-quan-ly-chuoi-cung-ung",
+      "ten_chuan": "Logistics & Quản lý Chuỗi cung ứng",
+      "cac_ten_khac": [],
+      "nhom_nganh": "kinh_te",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "y-khoa",
+      "ten_chuan": "Y khoa",
+      "cac_ten_khac": [],
+      "nhom_nganh": "y_duoc",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "dieu-duong",
+      "ten_chuan": "Điều dưỡng",
+      "cac_ten_khac": [],
+      "nhom_nganh": "y_duoc",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "duoc-hoc",
+      "ten_chuan": "Dược học",
+      "cac_ten_khac": [],
+      "nhom_nganh": "y_duoc",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ky-thuat-xet-nghiem-y-hoc",
+      "ten_chuan": "Kỹ thuật Xét nghiệm Y học",
+      "cac_ten_khac": [],
+      "nhom_nganh": "y_duoc",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "giao-duc-tieu-hoc",
+      "ten_chuan": "Giáo dục Tiểu học",
+      "cac_ten_khac": [],
+      "nhom_nganh": "su_pham",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "su-pham-toan",
+      "ten_chuan": "Sư phạm Toán học",
+      "cac_ten_khac": [],
+      "nhom_nganh": "su_pham",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "su-pham-tieng-anh",
+      "ten_chuan": "Sư phạm Tiếng Anh",
+      "cac_ten_khac": [],
+      "nhom_nganh": "su_pham",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "luat",
+      "ten_chuan": "Luật",
+      "cac_ten_khac": [],
+      "nhom_nganh": "xa_hoi_nhan_van",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "tam-ly-hoc",
+      "ten_chuan": "Tâm lý học",
+      "cac_ten_khac": [],
+      "nhom_nganh": "xa_hoi_nhan_van",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ngon-ngu-anh",
+      "ten_chuan": "Ngôn ngữ Anh",
+      "cac_ten_khac": [],
+      "nhom_nganh": "xa_hoi_nhan_van",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "nong-nghiep-cong-nghe-cao",
+      "ten_chuan": "Nông nghiệp Công nghệ cao",
+      "cac_ten_khac": [],
+      "nhom_nganh": "nong_lam",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "thu-y",
+      "ten_chuan": "Thú y",
+      "cac_ten_khac": [],
+      "nhom_nganh": "nong_lam",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "cong-nghe-thuc-pham",
+      "ten_chuan": "Công nghệ Thực phẩm",
+      "cac_ten_khac": [],
+      "nhom_nganh": "nong_lam",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "thiet-ke-do-hoa",
+      "ten_chuan": "Thiết kế Đồ hoạ",
+      "cac_ten_khac": [],
+      "nhom_nganh": "nghe_thuat_truyen_thong",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "truyen-thong-da-phuong-tien",
+      "ten_chuan": "Truyền thông Đa phương tiện",
+      "cac_ten_khac": [],
+      "nhom_nganh": "nghe_thuat_truyen_thong",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "bao-chi",
+      "ten_chuan": "Báo chí",
+      "cac_ten_khac": [],
+      "nhom_nganh": "nghe_thuat_truyen_thong",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "nganh-khac",
+      "ten_chuan": "Ngành khác (ngoài danh mục)",
+      "cac_ten_khac": [],
+      "nhom_nganh": "khac",
+      "trang_thai": "active",
+      "updated_at": "2026-07-19",
+      "review_status": "approved"
+    }
+  ]
+}

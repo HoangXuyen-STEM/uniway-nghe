@@ -1,0 +1,52 @@
+{
+  "dimensions": [
+    {
+      "id": "O",
+      "name": "Khám phá",
+      "description": "Mức độ cởi mở với trải nghiệm mới, sự sáng tạo và trí tưởng tượng."
+    },
+    {
+      "id": "C",
+      "name": "Kỷ luật",
+      "description": "Mức độ tổ chức, trách nhiệm và định hướng mục tiêu."
+    },
+    {
+      "id": "E",
+      "name": "Kết nối",
+      "description": "Mức độ hướng ngoại, sự nhiệt tình xã hội và tương tác với người khác."
+    },
+    {
+      "id": "A",
+      "name": "Đồng hành",
+      "description": "Mức độ thấu cảm, sự hợp tác và quan tâm đến người khác."
+    },
+    {
+      "id": "S",
+      "name": "Vững vàng",
+      "description": "Khả năng giữ bình tĩnh, chịu áp lực và phục hồi sau thất bại."
+    }
+  ],
+  "fde": {
+    "name": "Mức sẵn sàng với bài toán mở",
+    "levels": [
+      {
+        "min": 0,
+        "max": 4,
+        "name": "Đang khởi động",
+        "message": "Bạn quen với môi trường có hướng dẫn rõ ràng. Kỹ năng giải bài toán mở là thứ luyện được, không phải bẩm sinh. Hãy bắt đầu bằng cách tự tìm giải pháp cho những vấn đề nhỏ hàng ngày thay vì hỏi người khác ngay lập tức."
+      },
+      {
+        "min": 5,
+        "max": 8,
+        "name": "Sẵn sàng thử",
+        "message": "Bạn đã có tư duy mở và dám thử thách bản thân. Kỹ năng giải bài toán mở là thứ luyện được, không phải bẩm sinh. Hãy tích cực nhận thêm những phần việc chưa rõ ràng trong các hoạt động nhóm."
+      },
+      {
+        "min": 9,
+        "max": 12,
+        "name": "Máu thực chiến",
+        "message": "Tuyệt vời! Bạn khao khát những đề bài khó chưa có đáp án. Kỹ năng giải bài toán mở là thứ luyện được, không phải bẩm sinh. Hãy rèn luyện thêm bằng cách tham gia các cuộc thi khoa học kỹ thuật hoặc dự án thực địa."
+      }
+    ]
+  }
+}

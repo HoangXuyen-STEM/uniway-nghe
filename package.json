@@ -1,0 +1,35 @@
+{
+  "name": "uniway-new",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "check-catalog": "node scripts/check-catalog.mjs",
+    "prebuild": "npm run check-catalog && npm run check-forbidden && npm run check-assets && npm run qa",
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "qa": "node scripts/qa-check.mjs",
+    "check-forbidden": "node scripts/check-forbidden-strings.mjs",
+    "check-assets": "node scripts/check-assets.mjs",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^7.18.1",
+    "recharts": "^3.9.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "oxlint": "^1.71.0",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.1.1",
+    "vitest": "^4.1.10"
+  }
+}

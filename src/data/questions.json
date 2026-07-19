@@ -1,0 +1,266 @@
+[
+  {
+    "id": "o1",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình thích tìm hiểu những chủ đề lạ mà bạn bè ít ai quan tâm.",
+    "dimension": "O",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "o2",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình hay tưởng tượng ra những thứ chưa tồn tại — sản phẩm, câu chuyện, cách làm mới.",
+    "dimension": "O",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "o3",
+    "section": "A",
+    "type": "likert",
+    "title": "Khi nghe một ý tưởng khác thường, phản ứng đầu tiên của mình là tò mò chứ không phải nghi ngờ.",
+    "dimension": "O",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "o4",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình thấy thoải mái nhất khi mọi thứ quen thuộc, không thích thay đổi cách làm.",
+    "dimension": "O",
+    "reverse": true,
+    "scale": 5
+  },
+  {
+    "id": "c1",
+    "section": "A",
+    "type": "likert",
+    "title": "Khi đã đặt mục tiêu, mình theo đến cùng dù mất nhiều thời gian.",
+    "dimension": "C",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "c2",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình thường lên kế hoạch trước khi bắt tay vào việc.",
+    "dimension": "C",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "c3",
+    "section": "A",
+    "type": "likert",
+    "title": "Góc học tập / tài liệu của mình được sắp xếp có trật tự riêng.",
+    "dimension": "C",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "c4",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình hay để bài tập/công việc dồn đến sát hạn mới làm.",
+    "dimension": "C",
+    "reverse": true,
+    "scale": 5
+  },
+  {
+    "id": "e1",
+    "section": "A",
+    "type": "likert",
+    "title": "Ở chỗ đông người, mình thấy có năng lượng hơn là mệt.",
+    "dimension": "E",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "e2",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình thường là người chủ động bắt chuyện, đề xuất ý kiến trong nhóm.",
+    "dimension": "E",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "e3",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình thích thuyết trình hoặc kể chuyện trước lớp hơn là nộp bài viết.",
+    "dimension": "E",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "e4",
+    "section": "A",
+    "type": "likert",
+    "title": "Sau một ngày hoạt động nhóm, mình cần thời gian một mình để 'sạc pin'.",
+    "dimension": "E",
+    "reverse": true,
+    "scale": 5
+  },
+  {
+    "id": "a1",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình dễ nhận ra khi ai đó buồn hay gặp khó khăn, và muốn giúp.",
+    "dimension": "A",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "a2",
+    "section": "A",
+    "type": "likert",
+    "title": "Trong tranh luận, mình cố hiểu góc nhìn của đối phương trước khi phản bác.",
+    "dimension": "A",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "a3",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình thấy vui khi cả nhóm cùng thắng hơn là một mình nổi bật.",
+    "dimension": "A",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "a4",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình ưu tiên việc của mình xong trước, việc người khác tính sau.",
+    "dimension": "A",
+    "reverse": true,
+    "scale": 5
+  },
+  {
+    "id": "s1",
+    "section": "A",
+    "type": "likert",
+    "title": "Trước kỳ thi hoặc sự kiện lớn, mình vẫn giữ được bình tĩnh.",
+    "dimension": "S",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "s2",
+    "section": "A",
+    "type": "likert",
+    "title": "Khi thất bại, mình buồn một lúc rồi nhanh chóng nghĩ cách làm lại.",
+    "dimension": "S",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "s3",
+    "section": "A",
+    "type": "likert",
+    "title": "Bị chê hoặc góp ý thẳng, mình tiếp nhận được mà không mất tinh thần lâu.",
+    "dimension": "S",
+    "reverse": false,
+    "scale": 5
+  },
+  {
+    "id": "s4",
+    "section": "A",
+    "type": "likert",
+    "title": "Mình hay lo lắng về những việc chưa xảy ra.",
+    "dimension": "S",
+    "reverse": true,
+    "scale": 5
+  },
+  {
+    "id": "f1",
+    "section": "B",
+    "type": "single_choice",
+    "title": "Thầy cô giao một đề tài cả lớp chưa ai từng làm, không có hướng dẫn mẫu. Cảm giác đầu tiên của bạn?",
+    "options": [
+      { "key": "a", "text": "Hơi hoang mang, mong có ai chỉ cách làm", "score": 0 },
+      { "key": "b", "text": "Lo lo, nhưng sẽ tìm tài liệu mò dần", "score": 1 },
+      { "key": "c", "text": "Thấy tò mò, muốn thử xem sao", "score": 2 },
+      { "key": "d", "text": "Thích! Đề bài mở mới đáng làm", "score": 3 }
+    ]
+  },
+  {
+    "id": "f2",
+    "section": "B",
+    "type": "single_choice",
+    "title": "Nhóm bạn làm sản phẩm cho một 'khách hàng thật' (quán ăn cần fanpage, CLB cần công cụ điểm danh...). Bạn muốn nhận phần nào?",
+    "options": [
+      { "key": "a", "text": "Phần có mẫu sẵn, làm theo là được", "score": 0 },
+      { "key": "b", "text": "Phần kỹ thuật rõ ràng, có đúng có sai", "score": 1 },
+      { "key": "c", "text": "Phần đi nói chuyện với khách để hiểu họ cần gì", "score": 2 },
+      { "key": "d", "text": "Phần khó nhất chưa ai biết giải", "score": 3 }
+    ]
+  },
+  {
+    "id": "f3",
+    "section": "B",
+    "type": "single_choice",
+    "title": "Giữa chừng dự án, phát hiện cách làm ban đầu sai hướng. Bạn sẽ?",
+    "options": [
+      { "key": "a", "text": "Cứ làm tiếp cho xong, sửa sau", "score": 0 },
+      { "key": "b", "text": "Hỏi thầy cô/người lớn xem nên làm gì", "score": 1 },
+      { "key": "c", "text": "Dừng lại, phân tích sai ở đâu rồi đổi hướng", "score": 3 },
+      { "key": "d", "text": "Đề xuất cả nhóm họp lại, chia nhau tìm phương án mới", "score": 2 }
+    ]
+  },
+  {
+    "id": "f4",
+    "section": "B",
+    "type": "single_choice",
+    "title": "Bạn học được nhiều nhất khi nào?",
+    "options": [
+      { "key": "a", "text": "Khi có bài giảng rõ ràng, đầy đủ", "score": 0 },
+      { "key": "b", "text": "Khi làm bài tập có đáp án đối chiếu", "score": 1 },
+      { "key": "c", "text": "Khi tự làm một thứ và nó hỏng, phải tự sửa", "score": 3 },
+      { "key": "d", "text": "Khi giải thích lại cho người khác hiểu", "score": 2 }
+    ]
+  },
+  {
+    "id": "c_hp",
+    "section": "C",
+    "type": "single_choice_context",
+    "title": "Khả năng tài chính gia đình cho học phí/năm của bạn ở khoảng nào?",
+    "options": [
+      { "key": "duoi20", "text": "Dưới 20 triệu/năm" },
+      { "key": "20den50", "text": "20–50 triệu/năm" },
+      { "key": "tren50", "text": "Trên 50 triệu/năm" },
+      { "key": "chua_ro", "text": "Chưa rõ" }
+    ]
+  },
+  {
+    "id": "c_kv",
+    "section": "C",
+    "type": "single_choice_context",
+    "title": "Bạn mong muốn học Đại học ở khu vực nào?",
+    "options": [
+      { "key": "gannha", "text": "Gần nhà (Tây Nguyên–miền Trung)" },
+      { "key": "tplon", "text": "TP lớn" },
+      { "key": "dau_cung_duoc", "text": "Đâu cũng được" }
+    ]
+  },
+  {
+    "id": "c_dm",
+    "section": "C",
+    "type": "single_choice_context",
+    "title": "Đâu là khối thi dự kiến mạnh nhất của bạn?",
+    "options": [
+      { "key": "A00-A01", "text": "A00-A01", "to_hop": ["A00", "A01"] },
+      { "key": "B00", "text": "B00", "to_hop": ["B00"] },
+      { "key": "C00", "text": "C00", "to_hop": ["C00"] },
+      { "key": "D01", "text": "D01", "to_hop": ["D01"] },
+      { "key": "Khác", "text": "Khác", "to_hop": [] }
+    ]
+  }
+]

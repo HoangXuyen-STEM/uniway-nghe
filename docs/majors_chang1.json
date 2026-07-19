@@ -1,0 +1,223 @@
+{
+  "_meta": {
+    "version": "P1-v1.1-chang1",
+    "ghi_chu": "3 ngành lát cắt dọc Chặng 1, trích từ majors.json P1-v1.1. Cả 3 đã approved — sẵn sàng render.",
+    "so_nganh": 3
+  },
+  "majors": [
+    {
+      "id": "tri-tue-nhan-tao",
+      "ten_nganh": "Trí tuệ Nhân tạo",
+      "nhom_nganh": "cong_nghe",
+      "mo_ta": "Ngành học cách dạy máy tính 'suy nghĩ': từ chatbot, xe tự lái đến hệ thống chẩn đoán bệnh. Bạn sẽ học toán, lập trình và cách đưa AI vào giải quyết vấn đề thật của con người.",
+      "bigFiveProfile": {
+        "O": 85,
+        "C": 75,
+        "E": 40,
+        "A": 45,
+        "S": 60
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01"
+      ],
+      "market_anchor": "global",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nhóm ngành được mở mới nhiều nhất toàn cầu. Từ năm 2012, các đại học Trung Quốc đã bổ sung khoảng 21.000 chương trình đào tạo và hủy hoặc tạm dừng khoảng 12.000 chương trình không còn phù hợp — làn sóng bổ sung gần đây hướng mạnh vào các lĩnh vực chiến lược mới nổi, tiêu biểu là 9 đại học TQ mở ngành 'trí tuệ hiện thân' (AI + robot); Việt Nam các ĐH lớn (BK HN, ĐHQG, FPT) liên tục mở rộng chỉ tiêu AI và dữ liệu (đề án tuyển sinh 2025–2026).",
+      "aiImpact": {
+        "tong_quan": "trung_binh",
+        "dau_viec": [
+          {
+            "ten": "Viết code huấn luyện/tinh chỉnh mô hình theo hướng dẫn có sẵn",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Làm sạch và chuẩn bị dữ liệu",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Thiết kế giải pháp AI cho một bài toán cụ thể (chọn cách tiếp cận, đánh đổi)",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Đánh giá mô hình có an toàn, công bằng, đáng tin không",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Làm việc với người dùng/doanh nghiệp để hiểu bài toán thật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Nghịch lý thú vị: AI tự động hoá chính các phần việc lặp lại của người làm AI. Phần con người còn lại — và ngày càng đắt giá — là phán đoán: bài toán nào đáng giải, giải pháp có đáng tin để dùng thật không."
+      },
+      "fde_version": "Kỹ sư AI triển khai thực địa: người mang mô hình vào bệnh viện, ngân hàng, nông trại thật — nơi dữ liệu lộn xộn, hệ thống cũ kỹ và người dùng hoài nghi. Đây là nhóm được săn đón nhất ngành hiện nay, vì xây demo thì dễ mà làm chạy thật mới khó.",
+      "duong_chuyen_huong": [
+        "khoa-hoc-du-lieu",
+        "an-toan-thong-tin",
+        "cong-nghe-vi-mach-ban-dan"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 12–20tr/tháng, kỹ sư 3–5 năm kinh nghiệm 30–60tr; thị trường quốc tế cao hơn nhiều lần. Cập nhật 07/2026",
+      "sources": [
+        {
+          "title": "Bộ Giáo dục Trung Quốc — thống kê điều chỉnh chương trình đào tạo từ 2012",
+          "url": "https://en.moe.gov.cn/news/media_highlights/202501/t20250121_1176522.html",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "SCMP — China's universities cut 12,000 'obsolete' degrees amid race to embrace AI era (dẫn số liệu Bộ GD TQ qua Tân Hoa Xã)",
+          "url": "https://www.scmp.com/economy/china-economy/article/3356913/chinas-universities-cut-12000-obsolete-degrees-amid-race-embrace-ai-era",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "khảo sát lương TopCV/VietnamWorks 2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO) — xác nhận link nguồn MOE + SCMP 2026-07-19",
+      "review_status": "approved"
+    },
+    {
+      "id": "ke-toan",
+      "ten_nganh": "Kế toán",
+      "nhom_nganh": "kinh_te",
+      "mo_ta": "Ngành ghi chép, kiểm soát và 'kể câu chuyện' tài chính của một tổ chức bằng con số. Mọi doanh nghiệp, trường học, bệnh viện đều cần — nhưng cách làm nghề đang thay đổi nhanh vì phần mềm và AI.",
+      "bigFiveProfile": {
+        "O": 40,
+        "C": 85,
+        "E": 40,
+        "A": 55,
+        "S": 70
+      },
+      "to_hop_mon": [
+        "A00",
+        "A01",
+        "D01"
+      ],
+      "market_anchor": "local",
+      "suc_song": "tai_cau_truc",
+      "suc_song_ghi_chu": "Ngành KHÔNG biến mất — doanh nghiệp nào cũng cần — nhưng đầu việc nhập liệu, đối chiếu, lập báo cáo định kỳ đang được phần mềm + AI làm thay rất nhanh. Nhánh sống khoẻ: kế toán quản trị, phân tích tài chính, kiểm toán, thuế — nơi cần phán đoán và chịu trách nhiệm pháp lý.",
+      "aiImpact": {
+        "tong_quan": "cao",
+        "dau_viec": [
+          {
+            "ten": "Nhập liệu chứng từ, đối chiếu sổ sách",
+            "muc_ai": "rat_cao"
+          },
+          {
+            "ten": "Lập báo cáo tài chính định kỳ",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Phân tích số liệu để tư vấn quyết định kinh doanh",
+            "muc_ai": "trung_binh"
+          },
+          {
+            "ten": "Xử lý tình huống thuế/pháp lý phức tạp, làm việc với cơ quan chức năng",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Chịu trách nhiệm ký và bảo vệ số liệu trước pháp luật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Con số thì máy tính được, nhưng trách nhiệm thì không giao cho máy được. Người kế toán tương lai giống 'bác sĩ tài chính' của doanh nghiệp: đọc số liệu máy làm ra, chẩn đoán vấn đề và chịu trách nhiệm về kết luận của mình."
+      },
+      "fde_version": "Kế toán thực chiến: người xuống tận doanh nghiệp nhỏ (quán cà phê, nông trại, xưởng gỗ ở chính Đắk Lắk) đang chuyển đổi số, tự thiết kế quy trình quản lý tiền phù hợp với từng nơi — thay vì ngồi chờ chứng từ đến bàn. AI làm sổ sách, họ làm giải pháp.",
+      "duong_chuyen_huong": [
+        "logistics-quan-ly-chuoi-cung-ung",
+        "khoa-hoc-du-lieu",
+        "quan-tri-kinh-doanh"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–12tr/tháng; kế toán trưởng/kiểm toán viên có chứng chỉ hành nghề 25–50tr. Cập nhật 07/2026",
+      "sources": [
+        {
+          "title": "WEF Future of Jobs Report 2025",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/",
+          "accessed_at": "2026-07-10"
+        },
+        {
+          "title": "TopCV 2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    },
+    {
+      "id": "nong-nghiep-cong-nghe-cao",
+      "ten_nganh": "Nông nghiệp Công nghệ cao",
+      "nhom_nganh": "nong_lam",
+      "mo_ta": "Ngành đưa cảm biến, dữ liệu, tự động hoá và cả AI vào trồng trọt, chăn nuôi. Ở Tây Nguyên — thủ phủ cà phê, sầu riêng, hồ tiêu của cả nước — đây là ngành học ngay trên sân nhà mình.",
+      "bigFiveProfile": {
+        "O": 65,
+        "C": 70,
+        "E": 50,
+        "A": 55,
+        "S": 65
+      },
+      "to_hop_mon": [
+        "A00",
+        "B00"
+      ],
+      "market_anchor": "local",
+      "suc_song": "phat_trien",
+      "suc_song_ghi_chu": "Nông sản VN xuất khẩu kỷ lục nhiều năm liên tiếp, trong khi lao động nông nghiệp già hoá — nhu cầu người trẻ biết công nghệ rất lớn. Các trường (Nông Lâm TP.HCM, Học viện NN, ĐH Tây Nguyên) mở rộng đào tạo hướng CNC. Lưu ý: 'nông nghiệp truyền thống thuần tuý' mới là nhánh thu hẹp; nhánh CNC đang mở rộng.",
+      "aiImpact": {
+        "tong_quan": "thap",
+        "dau_viec": [
+          {
+            "ten": "Theo dõi sâu bệnh, dinh dưỡng cây trồng bằng ảnh/cảm biến",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Ghi chép nhật ký canh tác, truy xuất nguồn gốc",
+            "muc_ai": "cao"
+          },
+          {
+            "ten": "Vận hành, hiệu chỉnh hệ thống tưới/nhà màng cho từng vườn cụ thể",
+            "muc_ai": "thap"
+          },
+          {
+            "ten": "Xử lý sự cố ngoài đồng ruộng (thời tiết, dịch bệnh bùng phát)",
+            "muc_ai": "rat_thap"
+          },
+          {
+            "ten": "Làm việc với nông dân để chuyển giao kỹ thuật",
+            "muc_ai": "rat_thap"
+          }
+        ],
+        "phan_con_nguoi": "Robot còn rất vụng trong thế giới vật lý lộn xộn: mỗi vườn cà phê một kiểu đất, một kiểu bệnh, một ông chủ vườn với thói quen riêng. AI đưa ra khuyến nghị — nhưng người đứng giữa vườn quyết định và chịu trách nhiệm với cả vụ mùa."
+      },
+      "fde_version": "Kỹ sư nông nghiệp thực chiến: người xuống tận vườn của nông dân, chẩn đoán vì sao năng suất thấp, lắp và tinh chỉnh giải pháp cho ĐÚNG vườn đó — không có hai vườn giống nhau. Đây gần như là định nghĩa gốc của 'forward deployed' áp vào nông nghiệp, và Tây Nguyên là thị trường khổng lồ cho vai trò này.",
+      "duong_chuyen_huong": [
+        "cong-nghe-thuc-pham",
+        "thu-y",
+        "logistics-quan-ly-chuoi-cung-ung"
+      ],
+      "muc_luong_tham_khao": "VN khởi điểm 8–14tr/tháng; kỹ sư có kinh nghiệm tại doanh nghiệp nông nghiệp lớn hoặc tự làm chủ trang trại CNC: thu nhập rất biến động theo mùa vụ và quy mô. Cập nhật 07/2026.",
+      "sources": [
+        {
+          "title": "đề án tuyển sinh các trường 2025–2026",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        },
+        {
+          "title": "số liệu xuất khẩu nông sản Bộ NN&PTNT",
+          "url": null,
+          "accessed_at": "2026-07-10",
+          "_ghi_chu": "Nguồn đa trang/không có URL duy nhất — bổ sung link cụ thể khi rà soát dữ liệu Chặng 1"
+        }
+      ],
+      "updated_at": "2026-07",
+      "reviewed_by": "Xuyen (PO)",
+      "review_status": "approved"
+    }
+  ]
+}
